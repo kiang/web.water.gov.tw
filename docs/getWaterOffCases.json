@@ -148319,7 +148319,7 @@
         "startTime": "14:55:00",
         "lastUpdatedTime": "2026-11-30T06:55:12.184+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
         "pressureDownArea": {
@@ -148861,7 +148861,7 @@
         "startTime": "16:00:00",
         "lastUpdatedTime": "2026-11-30T07:31:49.381+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -148967,7 +148967,7 @@
         "startTime": "15:35:00",
         "lastUpdatedTime": "2026-11-30T07:35:49.188+0000",
         "endTime": "20:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -151449,7 +151449,7 @@
         "startTime": "15:46:00",
         "lastUpdatedTime": "2026-11-30T07:46:09.299+0000",
         "endTime": "18:30:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -161017,8 +161017,8 @@
             ]
         },
         "startTime": "17:09:00",
-        "lastUpdatedTime": "2026-11-30T09:09:03.952+0000",
-        "endTime": "20:00:00",
+        "lastUpdatedTime": "2026-11-30T11:53:51.241+0000",
+        "endTime": "23:30:00",
         "category": 2,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
@@ -219907,7 +219907,7 @@
         "startTime": "09:30:00",
         "lastUpdatedTime": "2026-11-30T07:53:00.842+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -226307,7 +226307,7 @@
         "startTime": "09:51:00",
         "lastUpdatedTime": "2026-11-30T01:51:25.383+0000",
         "endTime": "20:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
         "pressureDownArea": {
@@ -238289,7 +238289,7 @@
         "startTime": "11:30:00",
         "lastUpdatedTime": "2026-11-30T06:12:38.534+0000",
         "endTime": "18:30:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -239831,7 +239831,7 @@
         "startTime": "17:09:00",
         "lastUpdatedTime": "2026-11-30T09:09:18.224+0000",
         "endTime": "20:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -239915,7 +239915,7 @@
         "startTime": "17:15:00",
         "lastUpdatedTime": "2026-11-30T09:15:14.210+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
         "pressureDownArea": {
@@ -240197,8 +240197,8 @@
         "actualEndTime": null,
         "waterOffArea": null,
         "startTime": "18:04:00",
-        "lastUpdatedTime": "2026-11-30T10:04:54.485+0000",
-        "endTime": "20:00:00",
+        "lastUpdatedTime": "2026-11-30T11:47:06.468+0000",
+        "endTime": "23:00:00",
         "category": 2,
         "type": 1,
         "startDate": "2026-11-29T16:00:00.000+0000",
@@ -240258,6 +240258,76 @@
                         [
                             120.8258678746397,
                             24.332453946526947
+                        ]
+                    ]
+                ]
+            ]
+        },
+        "isSchedule": false
+    },
+    {
+        "no": "202611300105",
+        "endDate": "2026-11-30T16:00:00.000+0000",
+        "actualEndTime": null,
+        "waterOffArea": null,
+        "startTime": "19:00:00",
+        "lastUpdatedTime": "2026-11-30T10:51:59.915+0000",
+        "endTime": "02:00:00",
+        "category": 2,
+        "type": 1,
+        "startDate": "2026-11-29T16:00:00.000+0000",
+        "pressureDownArea": {
+            "type": "MultiPolygon",
+            "coordinates": [
+                [
+                    [
+                        [
+                            120.78047811985014,
+                            24.285621083828204
+                        ],
+                        [
+                            120.7806712388992,
+                            24.285806892368925
+                        ],
+                        [
+                            120.78026890754697,
+                            24.286232295109357
+                        ],
+                        [
+                            120.77892780303955,
+                            24.28750116033523
+                        ],
+                        [
+                            120.76757669448853,
+                            24.28934453731949
+                        ],
+                        [
+                            120.75109720230104,
+                            24.288092804140547
+                        ],
+                        [
+                            120.74865102767946,
+                            24.28500253501648
+                        ],
+                        [
+                            120.74877977371219,
+                            24.280914658424464
+                        ],
+                        [
+                            120.7595729827881,
+                            24.28023007292691
+                        ],
+                        [
+                            120.76890707015988,
+                            24.281188491590317
+                        ],
+                        [
+                            120.7759881019592,
+                            24.284748269018475
+                        ],
+                        [
+                            120.78047811985014,
+                            24.285621083828204
                         ]
                     ]
                 ]
