@@ -1,3 +1,278 @@
 {
-    "supply": []
+    "supply": [],
+    "notsupply": [
+        {
+            "id": 6213,
+            "name": "鳳鳴公園",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市鶯歌區新北市鶯歌區鳳鳴路160號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.33534,
+                    24.967219999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6214,
+            "name": "民和街6號對面",
+            "district": 12,
+            "division": 14,
+            "contact": null,
+            "phone": null,
+            "address": "新北市樹林區民和街6號對面",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.38549,
+                    24.968594
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6215,
+            "name": "隆恩街239號(新北市客家文化園區)",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市三峽區隆恩街239號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.36040000000001,
+                    24.942109999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6216,
+            "name": "鶯歌尖山公園",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市鶯歌區新北市鶯歌區尖山路137巷",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.346794,
+                    24.94786799999998
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6217,
+            "name": "東鶯里鶯歌火車站後站旁",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市鶯歌區鶯歌區文化路70號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.35514,
+                    24.954114999999998
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6218,
+            "name": "消防隊(鶯歌分隊)對面",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市鶯歌區新北市鶯歌區建國路420號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.342834,
+                    24.951895
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6219,
+            "name": "同慶里活動中心旁",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市鶯歌區鶯歌區育英街與尖山埔路口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.34730999999998,
+                    24.951272999999983
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6220,
+            "name": "北鶯里建國路6號(麗寶香榭車道旁)",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市鶯歌區新北市鶯歌區建國路6號前",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.356705,
+                    24.956523999999984
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6221,
+            "name": "柑園街二段501號(西園活動中心)",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市樹林區柑園街二段501號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.361626,
+                    24.94552799999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6222,
+            "name": "鶯歌區公所前",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市鶯歌區新北市鶯歌區仁愛路55號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.35436,
+                    24.955932999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6223,
+            "name": "鳳福公園",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市鶯歌區新北市鶯歌區鳳福里鳳福路155號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.33001,
+                    24.974776999999996
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6224,
+            "name": "二橋里鶯歌高職前",
+            "district": 12,
+            "division": 18,
+            "contact": null,
+            "phone": null,
+            "address": "新北市鶯歌區新北市鶯歌區中正三路154號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.33501,
+                    24.939284999999998
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6225,
+            "name": "四川路一段287號(舊台電大樓前)",
+            "district": 12,
+            "division": 76,
+            "contact": null,
+            "phone": null,
+            "address": "新北市板橋區四川路一段287號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.45884,
+                    25.000752999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        }
+    ]
 }
