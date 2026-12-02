@@ -252,28 +252,5 @@
             "interfaceNumber": null,
             "meterSetting": 0
         }
-    ],
-    "notsupply": [
-        {
-            "id": 6225,
-            "name": "四川路一段287號(舊台電大樓前)",
-            "district": 12,
-            "division": 76,
-            "contact": null,
-            "phone": null,
-            "address": "新北市板橋區四川路一段287號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13520736.221141687,
-                    2875837.1137191225
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        }
     ]
 }
