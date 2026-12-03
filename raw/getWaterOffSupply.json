@@ -839,6 +839,554 @@
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
+        },
+        {
+            "id": 6282,
+            "name": "南區合作街6號(長春里活動中心)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區合作街6號(長春里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433973.81001741,
+                    2769696.0781452623
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6283,
+            "name": "南區信義南街與國光路交叉口-醒修宮停車場",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區信義南街與國光路交叉口(醒修宮停車場)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433777.887713613,
+                    2769181.569423526
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6284,
+            "name": "南區忠孝路與濟世街口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區忠孝路與濟世街口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433918.150272014,
+                    2769041.906043771
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6285,
+            "name": "南區建成路與仁和路交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區建成路與仁和路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433841.339823367,
+                    2768829.0590178818
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6286,
+            "name": "南區仁和路與正義街交叉口(公佈欄旁)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區仁和路與正義街交叉口(公佈欄旁)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434150.808007771,
+                    2768808.8112571994
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6287,
+            "name": "南區南門路與正義街交叉口(佈告欄旁)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區南門路與正義街交叉口(佈告欄旁)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434150.808007771,
+                    2768332.2646201607
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6288,
+            "name": "南區新華街168號(新榮里辦公處)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區新華街168號(新榮里辦公處)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433178.432255695,
+                    2769167.0541319572
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6289,
+            "name": "南區五權南路325號(信義國小前)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區五權南路325號(信義國小前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432915.161659967,
+                    2768241.7626543003
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6290,
+            "name": "南區復興園路與仁義街交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區復興園路與仁義街交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433158.951344805,
+                    2768736.35864202
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6291,
+            "name": "南區南和路與南和路38巷口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區南和路與南和路38巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432779.3518812,
+                    2767394.5823683483
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6292,
+            "name": "南區興大路301巷口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區興大路301巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433128.227165343,
+                    2767647.6583315074
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6293,
+            "name": "南區復興路二段152號(四育國中四育館)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區復興路二段152號(四育國中四育館)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432363.016985632,
+                    2768777.0979498974
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6294,
+            "name": "南區福中街39號(福興里辦公處)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區福中街39號(福興里辦公處)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432597.901111206,
+                    2768821.6185726505
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6295,
+            "name": "南區復興路二段與新和街交叉口(樂家康)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區復興路二段與新和街交叉口(樂家康)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432200.045251109,
+                    2768535.591031655
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6296,
+            "name": "南區復興路2段57號(和平國小前)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區復興路2段57號(和平國小前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431848.720938165,
+                    2768074.0548730893
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6297,
+            "name": "南區工學路與工學路126巷口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區工學路與工學路126巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431926.644581722,
+                    2767670.9537227666
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6298,
+            "name": "南區高工路191號(台中高工大門右邊)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區高工路191號(台中高工大門右邊)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431957.814039147,
+                    2767221.5173609885
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6299,
+            "name": "南區福田二街與樹義路口樹仁公園",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區福田二街與樹義路口樹仁公園",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431007.590865733,
+                    2766679.7716496587
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6300,
+            "name": "南區德富路與工學北路交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區德富路與工學北路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431562.184568865,
+                    2767572.5278824246
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6301,
+            "name": "南區崇倫街52-3號(崇倫里活動中心)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區崇倫街52-3號(崇倫里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431512.536075972,
+                    2769096.1855493905
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6302,
+            "name": "南區復興北路與大慶街交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區復興北路與大慶街交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13430725.507276064,
+                    2767548.134957235
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        }
+    ],
+    "notsupply": [
+        {
+            "id": 6303,
+            "name": "校前街42號對面",
+            "district": 12,
+            "division": 76,
+            "contact": null,
+            "phone": null,
+            "address": "新北市板橋區校前街42號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13520985.576801063,
+                    2876145.661364089
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6304,
+            "name": "重慶路278巷18號轉角",
+            "district": 12,
+            "division": 76,
+            "contact": null,
+            "phone": null,
+            "address": "新北市板橋區重慶路278巷18號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13521123.61296965,
+                    2875704.8283050507
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6305,
+            "name": "重慶路290巷1號(學校圍牆旁)",
+            "district": 12,
+            "division": 76,
+            "contact": null,
+            "phone": null,
+            "address": "新北市板橋區重慶路290巷1號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13521206.657309778,
+                    2875604.970167164
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6306,
+            "name": "四川路一段287號(舊台電大樓前)",
+            "district": 12,
+            "division": 76,
+            "contact": null,
+            "phone": null,
+            "address": "新北市板橋區四川路一段287號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13520736.221141687,
+                    2875837.1137191225
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6307,
+            "name": "忠孝路48巷7弄底",
+            "district": 12,
+            "division": 76,
+            "contact": null,
+            "phone": null,
+            "address": "新北市板橋區忠孝路48巷7弄",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13520927.245387888,
+                    2875793.141280125
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
         }
     ]
 }
