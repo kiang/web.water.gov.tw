@@ -1,3 +1,46 @@
 {
-    "supply": []
+    "supply": [
+        {
+            "id": 6239,
+            "name": "大肚區王田里王福街1號(台茂公司廣場)",
+            "district": 4,
+            "division": 19,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大肚區大肚區王田路王福街1號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.58341,
+                    24.120255999999983
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6240,
+            "name": "大肚區王田里",
+            "district": 4,
+            "division": 19,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大肚區大肚區王田里興和路262號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.57886,
+                    24.120728000000003
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        }
+    ]
 }
