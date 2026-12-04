@@ -64,27 +64,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6242,
-            "name": "東山路2段30號前-大坑圓環東山派出所邊",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區東山路2段30號前(大坑圓環東山派出所邊)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.74032599999998,
-                    24.17927199999998
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6243,
             "name": "北屯廍子巷100號前(廍子里活動中心前)",
             "district": 4,
@@ -1273,6 +1252,27 @@
                 "coordinates": [
                     120.65026000000002,
                     24.11598799999999
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6308,
+            "name": "東山路2段30號前-大坑圓環東山派出所邊",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區東山路2段30號前(大坑圓環東山派出所邊)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.74032599999998,
+                    24.17927199999998
                 ]
             },
             "condition": 1,
