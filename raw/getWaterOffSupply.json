@@ -1597,27 +1597,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6327,
-            "name": "新福里活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區振福路300巷1號(新福里活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    0,
-                    -7.081154551613622e-10
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6328,
             "name": "立文公園",
             "district": 4,
