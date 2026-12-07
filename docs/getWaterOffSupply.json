@@ -3006,18 +3006,39 @@
             "meterSetting": 0
         },
         {
-            "id": 6394,
+            "id": 6396,
             "name": "忠孝路48巷7弄底",
             "district": 12,
             "division": 76,
             "contact": null,
             "phone": null,
-            "address": "新北市板橋區忠孝路48巷7弄",
+            "address": "新北市板橋區忠孝路48巷7弄19號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    121.46055599999998,
-                    25.000395000000008
+                    121.461845,
+                    25.00057399999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6397,
+            "name": "重慶路278巷18號轉角",
+            "district": 12,
+            "division": 76,
+            "contact": null,
+            "phone": null,
+            "address": "新北市板橋區重慶路278巷18號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.46232000000002,
+                    24.999676
                 ]
             },
             "condition": 2,
