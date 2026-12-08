@@ -1,7 +1,7 @@
 {
     "no": "202612010039",
     "endDate": "2026-12-08T16:00:00.000+0000",
-    "actualEndTime": null,
+    "actualEndTime": "2026-12-08T15:29:32.851+0000",
     "waterOffArea": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -368,9 +368,9 @@
         ]
     },
     "startTime": "09:00:00",
-    "lastUpdatedTime": "2026-12-01T02:31:25.144+0000",
+    "lastUpdatedTime": "2026-12-08T15:29:32.851+0000",
     "endTime": "08:00:00",
-    "category": 2,
+    "category": 1,
     "type": 2,
     "startDate": "2026-12-07T16:00:00.000+0000",
     "pressureDownArea": null,
