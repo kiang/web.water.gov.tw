@@ -1,1224 +1,6 @@
 {
     "supply": [
         {
-            "id": 6243,
-            "name": "北屯廍子巷100號前(廍子里活動中心前)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區廍子巷100號前(廍子里活動中心前)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13440065.212553618,
-                    2773321.9064532253
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6244,
-            "name": "北屯區和祥街43號對面",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區和祥街43號對面",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439326.051134752,
-                    2775105.3021805543
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6245,
-            "name": "北屯建和路2段245號及軍福15路交叉口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區建和路2段245號及軍福15路交叉口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438996.100164039,
-                    2774620.021641518
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6246,
-            "name": "北屯區景賢六路200號前(東山國中前)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區景賢六路200號前(東山國中前)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437602.380139308,
-                    2773719.7851375896
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6247,
-            "name": "軍和街1號對面",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區軍和街1號對面",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437942.34986419,
-                    2774672.1242084
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6248,
-            "name": "北屯區松竹五路1段291巷口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區松竹五路1段291巷口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437203.188445322,
-                    2774725.203115011
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6249,
-            "name": "北屯區東山路一段37巷東光公園",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區東山路一段37巷東光公園",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436191.294274013,
-                    2774243.960976367
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6250,
-            "name": "北屯區敦富二街與南興路交叉口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區敦富二街與南興路交叉口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436757.353884697,
-                    2775972.670520328
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6251,
-            "name": "北屯區松竹北路32號旁(松勇公園)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區松竹北路32號旁(松勇公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436401.688111613,
-                    2776005.25268688
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6252,
-            "name": "東山路一段138巷8弄1號對面公園小綠地",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區東山路一段138巷8弄1號對面公園小綠地",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436569.780542709,
-                    2774006.2738434197
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6253,
-            "name": "北屯區國豐街360號(里民集會所)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區國豐街360號(里民集會所)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435875.14692016,
-                    2773384.497550718
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6254,
-            "name": "北屯區三光北一街106號對面人行道",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區三光北一街106號對面人行道",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436089.99353739,
-                    2773930.6246953877
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6255,
-            "name": "北區國強街62號(建德里活動中心)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北區北區國強街62號(建德里活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435980.900436413,
-                    2772636.7150899405
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6256,
-            "name": "北區東光路肉品市場(停車場前)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北區北區東光路肉品市場(停車場前)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436162.796484372,
-                    2772334.5133019197
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6257,
-            "name": "北區自強一街2號旁空地",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北區北區自強一街2號旁空地",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435940.268822273,
-                    2772067.575296238
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6258,
-            "name": "南京東路與進化路168巷口-千合花藝旁",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區南京東路一段與進化路168巷交叉口(千合花藝中心旁空地)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435933.478333337,
-                    2771245.0738574644
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6259,
-            "name": "東區自強街2巷32號(合作里集會所)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區自強街2巷32號(合作里集會所)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435884.052479424,
-                    2771714.0236764885
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6260,
-            "name": "東區進德北路81號對面路口人行道",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區進德北路81號對面路口人行道",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435425.416177355,
-                    2771806.2537607676
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6261,
-            "name": "北區國豐街61號(錦洲里辦公處旁)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北區北區國豐街61號(錦洲里辦公處旁)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435804.459043507,
-                    2772650.0135672526
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6262,
-            "name": "北屯區國校巷與進化北路口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯國校巷與進化北路口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435224.37317698,
-                    2773294.5763062793
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6263,
-            "name": "北屯區崇興路一段38號(北屯里辦公處)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區崇興路一段38號(北屯里辦公處)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435270.236807188,
-                    2773642.795246375
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6264,
-            "name": "北屯區北平路4段46-8號",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯北平路4段46-8號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13434954.534731299,
-                    2774205.4036796093
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6265,
-            "name": "東區三賢街與東英15街口(三賢公園前)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區三賢街與東英15街口(三賢公園前)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437153.094674466,
-                    2771234.3384388257
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6266,
-            "name": "東區長福路與東英二街交叉口(東信福德祠)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區長福路與東英二街交叉口(東信福德祠)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436697.79795712,
-                    2769877.0994739067
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6267,
-            "name": "東區長福路499號對面公園邊",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區長福路499號對面公園邊",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436508.55482277,
-                    2770959.489840007
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6268,
-            "name": "東區旱溪街48號(樂成宮前)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區旱溪街48號(樂成宮前)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436027.654622545,
-                    2770590.4708224228
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6270,
-            "name": "東區育英路45號正對面(成功國小人行道)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區育英路45號正對面(成功國小人行道)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436055.484495243,
-                    2770169.128875583
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6271,
-            "name": "樂業一路與樂業一路135巷口(泉源公園)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區樂業一路與樂業一路135巷口(泉源公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435621.783759115,
-                    2770092.156518529
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6272,
-            "name": "東區東門路與東光園路空地(東光園道上)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區東門路與東光園路空地(東光園道上)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435672.545446916,
-                    2768963.231589926
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6273,
-            "name": "東區大智路與建德街口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區大智路與建德街口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435199.437611043,
-                    2769201.085803221
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6274,
-            "name": "東區立德東街45-1號(南門福神祠)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區立德東街45-1號(南門福神祠)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435024.666010499,
-                    2768868.8227689397
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6275,
-            "name": "東區互助街27號(新庄里辦公處旁)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區互助街27號(新庄里辦公處旁)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13434528.18108156,
-                    2769754.8732521213
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6276,
-            "name": "東區忠孝路與信義街218巷口-忠孝停車場",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區忠孝路與信義街218巷口(忠孝停車場)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435186.07927215,
-                    2769648.749465043
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6277,
-            "name": "中區興中街88號(四里活動中心)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市中區中區興中街88號(四里活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13434008.9869765,
-                    2771000.3569459934
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6278,
-            "name": "中區繼光街與光復路交叉口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市中區中區繼光街與光復路交叉口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13434535.973445915,
-                    2770587.66509144
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6279,
-            "name": "東區自由路三段與進德路交叉口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區自由路三段與進德路交叉口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435410.944643551,
-                    2770802.487954325
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6282,
-            "name": "南區合作街6號(長春里活動中心)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區合作街6號(長春里活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433973.81001741,
-                    2769696.0781452623
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6283,
-            "name": "南區信義南街與國光路交叉口-醒修宮停車場",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區信義南街與國光路交叉口(醒修宮停車場)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433777.887713613,
-                    2769181.569423526
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6284,
-            "name": "南區忠孝路與濟世街口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區忠孝路與濟世街口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433918.150272014,
-                    2769041.906043771
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6285,
-            "name": "南區建成路與仁和路交叉口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區建成路與仁和路交叉口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433841.339823367,
-                    2768829.0590178818
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6286,
-            "name": "南區仁和路與正義街交叉口(公佈欄旁)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區仁和路與正義街交叉口(公佈欄旁)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13434150.808007771,
-                    2768808.8112571994
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6287,
-            "name": "南區南門路與正義街交叉口(佈告欄旁)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區南門路與正義街交叉口(佈告欄旁)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13434150.808007771,
-                    2768332.2646201607
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6288,
-            "name": "南區新華街168號(新榮里辦公處)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區新華街168號(新榮里辦公處)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433178.432255695,
-                    2769167.0541319572
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6289,
-            "name": "南區五權南路325號(信義國小前)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區五權南路325號(信義國小前)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13432915.161659967,
-                    2768241.7626543003
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6290,
-            "name": "南區復興園路與仁義街交叉口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區復興園路與仁義街交叉口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433158.951344805,
-                    2768736.35864202
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6291,
-            "name": "南區南和路與南和路38巷口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區南和路與南和路38巷口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13432779.3518812,
-                    2767394.5823683483
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6292,
-            "name": "南區興大路301巷口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區興大路301巷口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433128.227165343,
-                    2767647.6583315074
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6293,
-            "name": "南區復興路二段152號(四育國中四育館)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區復興路二段152號(四育國中四育館)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13432363.016985632,
-                    2768777.0979498974
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6294,
-            "name": "南區福中街39號(福興里辦公處)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區福中街39號(福興里辦公處)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13432597.901111206,
-                    2768821.6185726505
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6295,
-            "name": "南區復興路二段與新和街交叉口(樂家康)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區復興路二段與新和街交叉口(樂家康)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13432200.045251109,
-                    2768535.591031655
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6296,
-            "name": "南區復興路2段57號(和平國小前)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區復興路2段57號(和平國小前)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13431848.720938165,
-                    2768074.0548730893
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6297,
-            "name": "南區工學路與工學路126巷口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區工學路與工學路126巷口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13431926.644581722,
-                    2767670.9537227666
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6298,
-            "name": "南區高工路191號(台中高工大門右邊)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區高工路191號(台中高工大門右邊)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13431957.814039147,
-                    2767221.5173609885
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6299,
-            "name": "南區福田二街與樹義路口樹仁公園",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區福田二街與樹義路口樹仁公園",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13431007.590865733,
-                    2766679.7716496587
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6300,
-            "name": "南區德富路與工學北路交叉口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區德富路與工學北路交叉口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13431562.184568865,
-                    2767572.5278824246
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6301,
-            "name": "南區崇倫街52-3號(崇倫里活動中心)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區崇倫街52-3號(崇倫里活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13431512.536075972,
-                    2769096.1855493905
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6302,
-            "name": "南區復興北路與大慶街交叉口",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區復興北路與大慶街交叉口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13430725.507276064,
-                    2767548.134957235
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6308,
-            "name": "東山路2段30號前-大坑圓環東山派出所邊",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區東山路2段30號前(大坑圓環東山派出所邊)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13440751.608533848,
-                    2775268.4486699686
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6309,
             "name": "廣停三停車場",
             "district": 4,
@@ -1315,27 +97,6 @@
                 "coordinates": [
                     13429287.259455012,
                     2766742.580015784
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6314,
-            "name": "烏日正和書院",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區三榮路二段420號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13424639.670714393,
-                    2766695.5042069727
                 ]
             },
             "condition": 1,
@@ -1464,7 +225,7 @@
                     2768126.2575383643
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1576,1350 +337,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6326,
-            "name": "番仔路土地公廟",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區新光路7-1號(番仔路土地公廟)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437366.271499334,
-                    2772309.1369146123
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6328,
-            "name": "立文公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區育才路440號對面(立文公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438029.17906701,
-                    2772531.7917219396
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6329,
-            "name": "新光活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區太平區樹德九街62號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437423.601037093,
-                    2772455.53971747
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6330,
-            "name": "新坪活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區新平路三段394巷1號(新坪活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439118.996881876,
-                    2772466.1539741405
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6331,
-            "name": "太平交通分隊",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區新平路三段72號(太平交通分隊)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438522.324411223,
-                    2771756.9667166276
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6332,
-            "name": "宜昌兒童公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區宜昌路330號對面(宜昌兒童公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437726.390052052,
-                    2770947.90068019
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6333,
-            "name": "新平立體停車場",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區樹孝路1號（新平立體停車場）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438030.292261915,
-                    2771573.6056409
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6334,
-            "name": "太平宜佳公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區宜佳街31巷7號對面(太平宜佳公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437714.144908065,
-                    2770373.821080624
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6335,
-            "name": "宜欣里聯合活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區宜昌東路1號(宜欣里聯合活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437962.387372533,
-                    2770306.240639595
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6336,
-            "name": "玉皇宫",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區東平路637號(玉皇宫)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437996.896414679,
-                    2769667.290580392
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6337,
-            "name": "原太平區公所",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中平路144號（原太平區公所）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    0,
-                    -7.081154551613622e-10
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6338,
-            "name": "社區公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區吉隆路與日新路口(社區公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435403.152279196,
-                    2767834.2663685624
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6339,
-            "name": "內新國小側門",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區日新路與新仁路轉角(內新國小側門)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435715.960048325,
-                    2767092.2381985877
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6340,
-            "name": "加恩台福基督教會",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區新甲路1號(加恩台福基督教會)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436080.42006118,
-                    2765886.334703778
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6341,
-            "name": "新仁活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區立新街71號（新仁活動中心）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436887.04109147,
-                    2766564.7659175745
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6342,
-            "name": "立新國小",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區立新一街與好來五街口(立新國小)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    0,
-                    -7.081154551613622e-10
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6343,
-            "name": "永豐路258號",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區永豐路258號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436936.578264873,
-                    2767699.981536442
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6344,
-            "name": "長億公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區永成北路151巷2號對面(長億公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437901.161652599,
-                    2767799.1399793774
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6345,
-            "name": "長億活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區長億路1號（長億活動中心）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438634.757096926,
-                    2767951.964741841
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6346,
-            "name": "中平公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區太平路176號(中平公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438274.081946755,
-                    2768388.7371370113
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6347,
-            "name": "中平活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中平九街181號(中平活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438660.360579807,
-                    2768358.6103045368
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6348,
-            "name": "建國建興活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區精美路301巷25號(建國建興活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439162.411483284,
-                    2768769.2916072165
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6349,
-            "name": "大明高中",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區新仁路三段210號(大明高中)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13434629.036540221,
-                    2767532.5235051177
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6350,
-            "name": "臺中市大里區大智路558號旁",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區大智路558號旁",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435160.475789268,
-                    2768343.4859247347
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6351,
-            "name": "西榮路與光榮街口",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區西榮路與光榮街口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13434504.803988494,
-                    2767044.673493129
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6352,
-            "name": "兒青館",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區新光路32號（兒青館）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435370.869626867,
-                    2766878.5640430334
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6353,
-            "name": "合歡福德宮前",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區新生路108號(合歡福德宮前)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435192.090524651,
-                    2766124.020085304
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6354,
-            "name": "益民國小",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區益民路二段48號(益民國小)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13434836.536071058,
-                    2766424.516171093
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6355,
-            "name": "國光花市停車場",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區德芳南路422號對面停車場(國光花市停車場)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    0,
-                    -7.081154551613622e-10
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6356,
-            "name": "東興活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區永興路260號（東興活動中心）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13434180.864270285,
-                    2767107.483327158
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6357,
-            "name": "7-11樹王店",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區文心南路1252號(7-11樹王店)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13432640.759115161,
-                    2766240.3640689207
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6358,
-            "name": "永隆活動中心旁",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區永隆六街16號對面(永隆活動中心旁)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433521.85288479,
-                    2766559.521773949
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6359,
-            "name": "臺中市太平區大興１９街口",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區大興19街與大興路口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13441044.824072598,
-                    2772614.1443057964
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6360,
-            "name": "光明光華里活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區大興十一街207號旁(光明光華里活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439542.01094689,
-                    2772097.5872936486
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6361,
-            "name": "臺中市屯區藝文中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區大興路201號(臺中市屯區藝文中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13440029.590316566,
-                    2772451.5136220017
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6362,
-            "name": "坪林森林公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中山路二段401號旁(坪林森林公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439403.974778306,
-                    2771691.8202191717
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6363,
-            "name": "太平國中",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中山路二段116號(太平國中)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13440086.363256868,
-                    2771477.9610653636
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6364,
-            "name": "豐年公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區大源二街與中山路二段541巷口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438896.357900288,
-                    2771074.0399987744
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6365,
-            "name": "圖書館太平坪林分館",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中山路一段213號(圖書館太平坪林分館)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439779.12146228,
-                    2770714.5334317936
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6366,
-            "name": "東村公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區東村八街13巷(東村公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439024.375314701,
-                    2770119.1150979833
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6367,
-            "name": "東平活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中和街32號(東平活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438706.001571031,
-                    2769801.47036144
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6368,
-            "name": "東平國小前",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中興東路213號（東平國小前）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438872.980807222,
-                    2769530.184432656
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6369,
-            "name": "太平區運動場",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中平路29巷口(太平區運動場)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438407.665335704,
-                    2769642.8943805634
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6370,
-            "name": "健民活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區大里區健民路(健民活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439707.876988173,
-                    2764217.0291163656
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6371,
-            "name": "光隆國小人行道",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區光興路487巷5號旁35米處(光隆國小)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439441.823405176,
-                    2766162.679363164
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6372,
-            "name": "德隆里社區活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區德興街136巷178號(德隆里社區活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438740.510613179,
-                    2766546.4724009456
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6373,
-            "name": "光興路765巷巷口",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區光興路765巷巷口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439617.708200632,
-                    2766895.6383543583
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6374,
-            "name": "興隆活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區太平區興隆路76號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439882.648588715,
-                    2767020.769234328
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6375,
-            "name": "7-11光興店",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區東方街與光興路口(7-11光興店)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13440084.136867052,
-                    2768231.1512721926
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6376,
-            "name": "建錄宮",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區長龍路一段318號(建錄宮)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13441287.50056253,
-                    2769241.7043467425
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6377,
-            "name": "正誠公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區鵬儀路469號(正誠公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13439791.92320372,
-                    2769212.673665217
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6378,
-            "name": "頭汴國小前",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區北田路20號（頭汴國小前)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13441995.492523974,
-                    2768437.281710076
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6379,
-            "name": "佛恩寺前",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區長龍路三段166號對面(佛恩寺前)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13444038.20518003,
-                    2765948.2862145607
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6380,
-            "name": "振坤宮廣場左側",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區仁化路518號(振坤宮廣場左側)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436447.329102837,
-                    2765141.960173509
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6381,
-            "name": "瑞城活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區瑞和街36號（瑞城活動中心）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436693.34517749,
-                    2763943.7672797544
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6382,
-            "name": "聖明宮",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區塗城路96號（聖明宮）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13437680.749060825,
-                    2763874.1417567786
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6383,
-            "name": "仁德活動中心旁",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區文化街117號旁（仁德活動中心旁）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13436270.331112474,
-                    2764714.1803753017
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6384,
-            "name": "金城活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區塗城路923巷（金城活動中心）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435772.176391177,
-                    2764412.863608342
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6385,
-            "name": "夏田活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區頂厝路125號(夏田活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13432773.229309205,
-                    2763829.025558995
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6386,
-            "name": "武澤宮財神廟",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區爽文路252號(武澤宮財神廟)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433446.823547995,
-                    2765279.6375202993
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6387,
-            "name": "市立圖書館大里大新分館邊",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區大新街36號(市立圖書館大里大新分館邊)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433861.37733171,
-                    2765555.1178031075
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6388,
-            "name": "大元里活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區大元路62-1號（大元里活動中心）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435007.968086882,
-                    2765080.0118605667
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6389,
-            "name": "草湖國小",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區西湖路32號(草湖國小)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435072.53339154,
-                    2762933.191159145
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6390,
-            "name": "太子宮",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區東湖里東南路207巷36號(太子宮)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435460.481816955,
-                    2762793.7055709376
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6408,
             "name": "校前街42號對面",
             "district": 12,
@@ -3019,6 +436,2612 @@
                 ]
             },
             "condition": 0,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6413,
+            "name": "烏日正和書院",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區三榮路二段420號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13424639.670714393,
+                    2766695.5042069727
+                ]
+            },
+            "condition": 1,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        }
+    ],
+    "notsupply": [
+        {
+            "id": 6243,
+            "name": "北屯廍子巷100號前(廍子里活動中心前)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區廍子巷100號前(廍子里活動中心前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13440065.212553618,
+                    2773321.9064532253
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6244,
+            "name": "北屯區和祥街43號對面",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區和祥街43號對面",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439326.051134752,
+                    2775105.3021805543
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6245,
+            "name": "北屯建和路2段245號及軍福15路交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區建和路2段245號及軍福15路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438996.100164039,
+                    2774620.021641518
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6246,
+            "name": "北屯區景賢六路200號前(東山國中前)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區景賢六路200號前(東山國中前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437602.380139308,
+                    2773719.7851375896
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6247,
+            "name": "軍和街1號對面",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區軍和街1號對面",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437942.34986419,
+                    2774672.1242084
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6248,
+            "name": "北屯區松竹五路1段291巷口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區松竹五路1段291巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437203.188445322,
+                    2774725.203115011
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6249,
+            "name": "北屯區東山路一段37巷東光公園",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區東山路一段37巷東光公園",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436191.294274013,
+                    2774243.960976367
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6250,
+            "name": "北屯區敦富二街與南興路交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區敦富二街與南興路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436757.353884697,
+                    2775972.670520328
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6251,
+            "name": "北屯區松竹北路32號旁(松勇公園)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區松竹北路32號旁(松勇公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436401.688111613,
+                    2776005.25268688
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6252,
+            "name": "東山路一段138巷8弄1號對面公園小綠地",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區東山路一段138巷8弄1號對面公園小綠地",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436569.780542709,
+                    2774006.2738434197
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6253,
+            "name": "北屯區國豐街360號(里民集會所)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區國豐街360號(里民集會所)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435875.14692016,
+                    2773384.497550718
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6254,
+            "name": "北屯區三光北一街106號對面人行道",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區三光北一街106號對面人行道",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436089.99353739,
+                    2773930.6246953877
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6255,
+            "name": "北區國強街62號(建德里活動中心)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北區北區國強街62號(建德里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435980.900436413,
+                    2772636.7150899405
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6256,
+            "name": "北區東光路肉品市場(停車場前)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北區北區東光路肉品市場(停車場前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436162.796484372,
+                    2772334.5133019197
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6257,
+            "name": "北區自強一街2號旁空地",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北區北區自強一街2號旁空地",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435940.268822273,
+                    2772067.575296238
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6258,
+            "name": "南京東路與進化路168巷口-千合花藝旁",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區南京東路一段與進化路168巷交叉口(千合花藝中心旁空地)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435933.478333337,
+                    2771245.0738574644
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6259,
+            "name": "東區自強街2巷32號(合作里集會所)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區自強街2巷32號(合作里集會所)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435884.052479424,
+                    2771714.0236764885
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6260,
+            "name": "東區進德北路81號對面路口人行道",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區進德北路81號對面路口人行道",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435425.416177355,
+                    2771806.2537607676
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6261,
+            "name": "北區國豐街61號(錦洲里辦公處旁)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北區北區國豐街61號(錦洲里辦公處旁)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435804.459043507,
+                    2772650.0135672526
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6262,
+            "name": "北屯區國校巷與進化北路口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯國校巷與進化北路口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435224.37317698,
+                    2773294.5763062793
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6263,
+            "name": "北屯區崇興路一段38號(北屯里辦公處)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區崇興路一段38號(北屯里辦公處)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435270.236807188,
+                    2773642.795246375
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6264,
+            "name": "北屯區北平路4段46-8號",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯北平路4段46-8號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434954.534731299,
+                    2774205.4036796093
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6265,
+            "name": "東區三賢街與東英15街口(三賢公園前)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區三賢街與東英15街口(三賢公園前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437153.094674466,
+                    2771234.3384388257
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6266,
+            "name": "東區長福路與東英二街交叉口(東信福德祠)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區長福路與東英二街交叉口(東信福德祠)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436697.79795712,
+                    2769877.0994739067
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6267,
+            "name": "東區長福路499號對面公園邊",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區長福路499號對面公園邊",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436508.55482277,
+                    2770959.489840007
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6268,
+            "name": "東區旱溪街48號(樂成宮前)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區旱溪街48號(樂成宮前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436027.654622545,
+                    2770590.4708224228
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6270,
+            "name": "東區育英路45號正對面(成功國小人行道)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區育英路45號正對面(成功國小人行道)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436055.484495243,
+                    2770169.128875583
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6271,
+            "name": "樂業一路與樂業一路135巷口(泉源公園)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區樂業一路與樂業一路135巷口(泉源公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435621.783759115,
+                    2770092.156518529
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6272,
+            "name": "東區東門路與東光園路空地(東光園道上)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區東門路與東光園路空地(東光園道上)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435672.545446916,
+                    2768963.231589926
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6273,
+            "name": "東區大智路與建德街口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區大智路與建德街口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435199.437611043,
+                    2769201.085803221
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6274,
+            "name": "東區立德東街45-1號(南門福神祠)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區立德東街45-1號(南門福神祠)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435024.666010499,
+                    2768868.8227689397
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6275,
+            "name": "東區互助街27號(新庄里辦公處旁)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區互助街27號(新庄里辦公處旁)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434528.18108156,
+                    2769754.8732521213
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6276,
+            "name": "東區忠孝路與信義街218巷口-忠孝停車場",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區忠孝路與信義街218巷口(忠孝停車場)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435186.07927215,
+                    2769648.749465043
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6277,
+            "name": "中區興中街88號(四里活動中心)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市中區中區興中街88號(四里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434008.9869765,
+                    2771000.3569459934
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6278,
+            "name": "中區繼光街與光復路交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市中區中區繼光街與光復路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434535.973445915,
+                    2770587.66509144
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6279,
+            "name": "東區自由路三段與進德路交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區自由路三段與進德路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435410.944643551,
+                    2770802.487954325
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6282,
+            "name": "南區合作街6號(長春里活動中心)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區合作街6號(長春里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433973.81001741,
+                    2769696.0781452623
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6283,
+            "name": "南區信義南街與國光路交叉口-醒修宮停車場",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區信義南街與國光路交叉口(醒修宮停車場)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433777.887713613,
+                    2769181.569423526
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6284,
+            "name": "南區忠孝路與濟世街口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區忠孝路與濟世街口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433918.150272014,
+                    2769041.906043771
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6285,
+            "name": "南區建成路與仁和路交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區建成路與仁和路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433841.339823367,
+                    2768829.0590178818
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6286,
+            "name": "南區仁和路與正義街交叉口(公佈欄旁)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區仁和路與正義街交叉口(公佈欄旁)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434150.808007771,
+                    2768808.8112571994
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6287,
+            "name": "南區南門路與正義街交叉口(佈告欄旁)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區南門路與正義街交叉口(佈告欄旁)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434150.808007771,
+                    2768332.2646201607
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6288,
+            "name": "南區新華街168號(新榮里辦公處)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區新華街168號(新榮里辦公處)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433178.432255695,
+                    2769167.0541319572
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6289,
+            "name": "南區五權南路325號(信義國小前)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區五權南路325號(信義國小前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432915.161659967,
+                    2768241.7626543003
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6290,
+            "name": "南區復興園路與仁義街交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區復興園路與仁義街交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433158.951344805,
+                    2768736.35864202
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6291,
+            "name": "南區南和路與南和路38巷口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區南和路與南和路38巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432779.3518812,
+                    2767394.5823683483
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6292,
+            "name": "南區興大路301巷口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區興大路301巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433128.227165343,
+                    2767647.6583315074
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6293,
+            "name": "南區復興路二段152號(四育國中四育館)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區復興路二段152號(四育國中四育館)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432363.016985632,
+                    2768777.0979498974
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6294,
+            "name": "南區福中街39號(福興里辦公處)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區福中街39號(福興里辦公處)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432597.901111206,
+                    2768821.6185726505
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6295,
+            "name": "南區復興路二段與新和街交叉口(樂家康)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區復興路二段與新和街交叉口(樂家康)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432200.045251109,
+                    2768535.591031655
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6296,
+            "name": "南區復興路2段57號(和平國小前)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區復興路2段57號(和平國小前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431848.720938165,
+                    2768074.0548730893
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6297,
+            "name": "南區工學路與工學路126巷口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區工學路與工學路126巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431926.644581722,
+                    2767670.9537227666
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6298,
+            "name": "南區高工路191號(台中高工大門右邊)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區高工路191號(台中高工大門右邊)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431957.814039147,
+                    2767221.5173609885
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6299,
+            "name": "南區福田二街與樹義路口樹仁公園",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區福田二街與樹義路口樹仁公園",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431007.590865733,
+                    2766679.7716496587
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6300,
+            "name": "南區德富路與工學北路交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區德富路與工學北路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431562.184568865,
+                    2767572.5278824246
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6301,
+            "name": "南區崇倫街52-3號(崇倫里活動中心)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區崇倫街52-3號(崇倫里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431512.536075972,
+                    2769096.1855493905
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6302,
+            "name": "南區復興北路與大慶街交叉口",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區復興北路與大慶街交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13430725.507276064,
+                    2767548.134957235
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6308,
+            "name": "東山路2段30號前-大坑圓環東山派出所邊",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區東山路2段30號前(大坑圓環東山派出所邊)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13440751.608533848,
+                    2775268.4486699686
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6328,
+            "name": "立文公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區育才路440號對面(立文公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438029.17906701,
+                    2772531.7917219396
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6329,
+            "name": "新光活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區太平區樹德九街62號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437423.601037093,
+                    2772455.53971747
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6330,
+            "name": "新坪活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區新平路三段394巷1號(新坪活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439118.996881876,
+                    2772466.1539741405
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6331,
+            "name": "太平交通分隊",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區新平路三段72號(太平交通分隊)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438522.324411223,
+                    2771756.9667166276
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6332,
+            "name": "宜昌兒童公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區宜昌路330號對面(宜昌兒童公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437726.390052052,
+                    2770947.90068019
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6333,
+            "name": "新平立體停車場",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區樹孝路1號（新平立體停車場）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438030.292261915,
+                    2771573.6056409
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6334,
+            "name": "太平宜佳公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區宜佳街31巷7號對面(太平宜佳公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437714.144908065,
+                    2770373.821080624
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6335,
+            "name": "宜欣里聯合活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區宜昌東路1號(宜欣里聯合活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437962.387372533,
+                    2770306.240639595
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6336,
+            "name": "玉皇宫",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區東平路637號(玉皇宫)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437996.896414679,
+                    2769667.290580392
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6337,
+            "name": "原太平區公所",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中平路144號（原太平區公所）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    0,
+                    -7.081154551613622e-10
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6338,
+            "name": "社區公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區吉隆路與日新路口(社區公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435403.152279196,
+                    2767834.2663685624
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6339,
+            "name": "內新國小側門",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區日新路與新仁路轉角(內新國小側門)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435715.960048325,
+                    2767092.2381985877
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6340,
+            "name": "加恩台福基督教會",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區新甲路1號(加恩台福基督教會)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436080.42006118,
+                    2765886.334703778
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6341,
+            "name": "新仁活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區立新街71號（新仁活動中心）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436887.04109147,
+                    2766564.7659175745
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6342,
+            "name": "立新國小",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區立新一街與好來五街口(立新國小)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    0,
+                    -7.081154551613622e-10
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6343,
+            "name": "永豐路258號",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區永豐路258號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436936.578264873,
+                    2767699.981536442
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6344,
+            "name": "長億公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區永成北路151巷2號對面(長億公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437901.161652599,
+                    2767799.1399793774
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6345,
+            "name": "長億活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區長億路1號（長億活動中心）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438634.757096926,
+                    2767951.964741841
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6346,
+            "name": "中平公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區太平路176號(中平公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438274.081946755,
+                    2768388.7371370113
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6347,
+            "name": "中平活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中平九街181號(中平活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438660.360579807,
+                    2768358.6103045368
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6348,
+            "name": "建國建興活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區精美路301巷25號(建國建興活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439162.411483284,
+                    2768769.2916072165
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6349,
+            "name": "大明高中",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區新仁路三段210號(大明高中)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434629.036540221,
+                    2767532.5235051177
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6350,
+            "name": "臺中市大里區大智路558號旁",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區大智路558號旁",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435160.475789268,
+                    2768343.4859247347
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6351,
+            "name": "西榮路與光榮街口",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區西榮路與光榮街口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434504.803988494,
+                    2767044.673493129
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6352,
+            "name": "兒青館",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區新光路32號（兒青館）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435370.869626867,
+                    2766878.5640430334
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6353,
+            "name": "合歡福德宮前",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區新生路108號(合歡福德宮前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435192.090524651,
+                    2766124.020085304
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6354,
+            "name": "益民國小",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區益民路二段48號(益民國小)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434836.536071058,
+                    2766424.516171093
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6355,
+            "name": "國光花市停車場",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區德芳南路422號對面停車場(國光花市停車場)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    0,
+                    -7.081154551613622e-10
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6356,
+            "name": "東興活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區永興路260號（東興活動中心）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434180.864270285,
+                    2767107.483327158
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6357,
+            "name": "7-11樹王店",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區文心南路1252號(7-11樹王店)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432640.759115161,
+                    2766240.3640689207
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6358,
+            "name": "永隆活動中心旁",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區永隆六街16號對面(永隆活動中心旁)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433521.85288479,
+                    2766559.521773949
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6359,
+            "name": "臺中市太平區大興１９街口",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區大興19街與大興路口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13441044.824072598,
+                    2772614.1443057964
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6360,
+            "name": "光明光華里活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區大興十一街207號旁(光明光華里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439542.01094689,
+                    2772097.5872936486
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6361,
+            "name": "臺中市屯區藝文中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區大興路201號(臺中市屯區藝文中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13440029.590316566,
+                    2772451.5136220017
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6362,
+            "name": "坪林森林公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中山路二段401號旁(坪林森林公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439403.974778306,
+                    2771691.8202191717
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6363,
+            "name": "太平國中",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中山路二段116號(太平國中)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13440086.363256868,
+                    2771477.9610653636
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6364,
+            "name": "豐年公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區大源二街與中山路二段541巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438896.357900288,
+                    2771074.0399987744
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6365,
+            "name": "圖書館太平坪林分館",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中山路一段213號(圖書館太平坪林分館)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439779.12146228,
+                    2770714.5334317936
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6366,
+            "name": "東村公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區東村八街13巷(東村公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439024.375314701,
+                    2770119.1150979833
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6367,
+            "name": "東平活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中和街32號(東平活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438706.001571031,
+                    2769801.47036144
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6368,
+            "name": "東平國小前",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中興東路213號（東平國小前）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438872.980807222,
+                    2769530.184432656
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6369,
+            "name": "太平區運動場",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中平路29巷口(太平區運動場)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438407.665335704,
+                    2769642.8943805634
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6370,
+            "name": "健民活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區大里區健民路(健民活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439707.876988173,
+                    2764217.0291163656
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6371,
+            "name": "光隆國小人行道",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區光興路487巷5號旁35米處(光隆國小)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439441.823405176,
+                    2766162.679363164
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6372,
+            "name": "德隆里社區活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區德興街136巷178號(德隆里社區活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438740.510613179,
+                    2766546.4724009456
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6373,
+            "name": "光興路765巷巷口",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區光興路765巷巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439617.708200632,
+                    2766895.6383543583
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6374,
+            "name": "興隆活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區太平區興隆路76號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439882.648588715,
+                    2767020.769234328
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6375,
+            "name": "7-11光興店",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區東方街與光興路口(7-11光興店)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13440084.136867052,
+                    2768231.1512721926
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6376,
+            "name": "建錄宮",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區長龍路一段318號(建錄宮)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13441287.50056253,
+                    2769241.7043467425
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6377,
+            "name": "正誠公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區鵬儀路469號(正誠公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439791.92320372,
+                    2769212.673665217
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6378,
+            "name": "頭汴國小前",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區北田路20號（頭汴國小前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13441995.492523974,
+                    2768437.281710076
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6379,
+            "name": "佛恩寺前",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區長龍路三段166號對面(佛恩寺前)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13444038.20518003,
+                    2765948.2862145607
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6380,
+            "name": "振坤宮廣場左側",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區仁化路518號(振坤宮廣場左側)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436447.329102837,
+                    2765141.960173509
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6381,
+            "name": "瑞城活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區瑞和街36號（瑞城活動中心）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436693.34517749,
+                    2763943.7672797544
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6382,
+            "name": "聖明宮",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區塗城路96號（聖明宮）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437680.749060825,
+                    2763874.1417567786
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6383,
+            "name": "仁德活動中心旁",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區文化街117號旁（仁德活動中心旁）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436270.331112474,
+                    2764714.1803753017
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6384,
+            "name": "金城活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區塗城路923巷（金城活動中心）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435772.176391177,
+                    2764412.863608342
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6385,
+            "name": "夏田活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區頂厝路125號(夏田活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13432773.229309205,
+                    2763829.025558995
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6386,
+            "name": "武澤宮財神廟",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區爽文路252號(武澤宮財神廟)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433446.823547995,
+                    2765279.6375202993
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6387,
+            "name": "市立圖書館大里大新分館邊",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區大新街36號(市立圖書館大里大新分館邊)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433861.37733171,
+                    2765555.1178031075
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6388,
+            "name": "大元里活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區大元路62-1號（大元里活動中心）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435007.968086882,
+                    2765080.0118605667
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6389,
+            "name": "草湖國小",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區西湖路32號(草湖國小)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435072.53339154,
+                    2762933.191159145
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6390,
+            "name": "太子宮",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區東湖里東南路207巷36號(太子宮)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435460.481816955,
+                    2762793.7055709376
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6414,
+            "name": "番仔路土地公廟",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區新光路7-1號(番仔路土地公廟)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13437366.271499334,
+                    2772309.1369146123
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6415,
+            "name": "新福里活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區振福路300巷1號(新福里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    0,
+                    -7.081154551613622e-10
+                ]
+            },
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
