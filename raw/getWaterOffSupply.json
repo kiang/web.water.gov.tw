@@ -1,300 +1,6 @@
 {
     "supply": [
         {
-            "id": 6309,
-            "name": "廣停三停車場",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區三榮北一路與三榮八路交叉口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13425506.849547675,
-                    2766588.791435303
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6310,
-            "name": "烏日朝天宮",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區公園路401號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13427569.599712072,
-                    2765934.627592642
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6311,
-            "name": "烏日國中旁",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區公園路與榮泰街口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13427158.830791045,
-                    2766227.314962613
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6312,
-            "name": "自治公園對面",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區公園路與五光路口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13428260.893749898,
-                    2765854.139527492
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6313,
-            "name": "烏日區圖書館",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區興祥街121號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13429287.259455012,
-                    2766742.580015784
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6315,
-            "name": "仁德活動中心",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區信義街116號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13429590.048469972,
-                    2766245.8520140816
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6318,
-            "name": "五光社區老人活動中心",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區五光路107號對面",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13431255.388052238,
-                    2764955.8720830246
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6319,
-            "name": "大肚區中和里活動中心",
-            "district": 4,
-            "division": 19,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大肚區台中市大肚區中和里南榮路299號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13422290.384180691,
-                    2767119.4355183677
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6320,
-            "name": "大肚區王田里",
-            "district": 4,
-            "division": 19,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大肚區大肚區王田里興和路262號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13422777.295633422,
-                    2768126.2575383643
-                ]
-            },
-            "condition": 0,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6321,
-            "name": "大肚區王田里王福街",
-            "district": 4,
-            "division": 19,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大肚區台中市大肚區王田里王福街500號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13422183.29483055,
-                    2768548.520095214
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6322,
-            "name": "大肚區王田里王福街1號(台茂公司廣場)",
-            "district": 4,
-            "division": 19,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大肚區大肚區王田路王福街1號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13423283.799316533,
-                    2768068.688253845
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6323,
-            "name": "大肚區社腳里",
-            "district": 4,
-            "division": 19,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大肚區台中市大肚區社腳里沙田路一段710巷12號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13420301.55015818,
-                    2769214.015418214
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6324,
-            "name": "大肚區福山里",
-            "district": 4,
-            "division": 19,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大肚區台中市大肚區福山里王福街988巷77號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13421278.935287347,
-                    2768971.6479079006
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6325,
-            "name": "大肚區營埔里",
-            "district": 4,
-            "division": 19,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大肚區台中市大肚區營埔里營埔二街52號旁",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13420466.859602008,
-                    2768223.223232798
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6408,
             "name": "校前街42號對面",
             "district": 12,
@@ -394,48 +100,6 @@
                 ]
             },
             "condition": 0,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6413,
-            "name": "烏日正和書院",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區三榮路二段420號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13424639.670714393,
-                    2766695.5042069727
-                ]
-            },
-            "condition": 0,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6417,
-            "name": "五光國小",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區光明路40號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13430316.964744851,
-                    2764884.778725358
-                ]
-            },
-            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1653,6 +1317,300 @@
                 "coordinates": [
                     13440751.608533848,
                     2775268.4486699686
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6309,
+            "name": "廣停三停車場",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區三榮北一路與三榮八路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13425506.849547675,
+                    2766588.791435303
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6310,
+            "name": "烏日朝天宮",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區公園路401號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13427569.599712072,
+                    2765934.627592642
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6311,
+            "name": "烏日國中旁",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區公園路與榮泰街口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13427158.830791045,
+                    2766227.314962613
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6312,
+            "name": "自治公園對面",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區公園路與五光路口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13428260.893749898,
+                    2765854.139527492
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6313,
+            "name": "烏日區圖書館",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區興祥街121號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13429287.259455012,
+                    2766742.580015784
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6315,
+            "name": "仁德活動中心",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區信義街116號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13429590.048469972,
+                    2766245.8520140816
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6318,
+            "name": "五光社區老人活動中心",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區五光路107號對面",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13431255.388052238,
+                    2764955.8720830246
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6319,
+            "name": "大肚區中和里活動中心",
+            "district": 4,
+            "division": 19,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大肚區台中市大肚區中和里南榮路299號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13422290.384180691,
+                    2767119.4355183677
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6320,
+            "name": "大肚區王田里",
+            "district": 4,
+            "division": 19,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大肚區大肚區王田里興和路262號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13422777.295633422,
+                    2768126.2575383643
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6321,
+            "name": "大肚區王田里王福街",
+            "district": 4,
+            "division": 19,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大肚區台中市大肚區王田里王福街500號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13422183.29483055,
+                    2768548.520095214
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6322,
+            "name": "大肚區王田里王福街1號(台茂公司廣場)",
+            "district": 4,
+            "division": 19,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大肚區大肚區王田路王福街1號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13423283.799316533,
+                    2768068.688253845
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6323,
+            "name": "大肚區社腳里",
+            "district": 4,
+            "division": 19,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大肚區台中市大肚區社腳里沙田路一段710巷12號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13420301.55015818,
+                    2769214.015418214
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6324,
+            "name": "大肚區福山里",
+            "district": 4,
+            "division": 19,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大肚區台中市大肚區福山里王福街988巷77號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13421278.935287347,
+                    2768971.6479079006
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6325,
+            "name": "大肚區營埔里",
+            "district": 4,
+            "division": 19,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大肚區台中市大肚區營埔里營埔二街52號旁",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13420466.859602008,
+                    2768223.223232798
                 ]
             },
             "condition": 2,
@@ -2985,6 +2943,27 @@
             "meterSetting": 0
         },
         {
+            "id": 6413,
+            "name": "烏日正和書院",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區三榮路二段420號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13424639.670714393,
+                    2766695.5042069727
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
             "id": 6414,
             "name": "番仔路土地公廟",
             "district": 4,
@@ -3018,6 +2997,48 @@
                 "coordinates": [
                     0,
                     -7.081154551613622e-10
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6417,
+            "name": "五光國小",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區光明路40號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13430316.964744851,
+                    2764884.778725358
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6418,
+            "name": "天德宮廣場",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區中山路1段144號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13429927.346527075,
+                    2766816.9747180473
                 ]
             },
             "condition": 2,
