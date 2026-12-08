@@ -127,48 +127,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6316,
-            "name": "五光國小",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區光明路40號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13430316.964744851,
-                    2764884.778725358
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6317,
-            "name": "天德宮廣場",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區中山路1段144號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13429927.346527075,
-                    2766816.9747180473
-                ]
-            },
-            "condition": 1,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6318,
             "name": "五光社區老人活動中心",
             "district": 4,
@@ -454,6 +412,27 @@
                 "coordinates": [
                     13424639.670714393,
                     2766695.5042069727
+                ]
+            },
+            "condition": 0,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6417,
+            "name": "五光國小",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區光明路40號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13430316.964744851,
+                    2764884.778725358
                 ]
             },
             "condition": 1,
