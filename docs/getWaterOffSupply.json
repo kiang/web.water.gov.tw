@@ -1724,27 +1724,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6338,
-            "name": "社區公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區吉隆路與日新路口(社區公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.69228000000001,
-                    24.118334000000004
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6339,
             "name": "內新國小側門",
             "district": 4,
@@ -1967,27 +1946,6 @@
                 "coordinates": [
                     120.68532600000002,
                     24.11585999999999
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6350,
-            "name": "臺中市大里區大智路558號旁",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區大智路558號旁",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.69010000000002,
-                    24.122508999999987
                 ]
             },
             "condition": 2,
@@ -2387,27 +2345,6 @@
                 "coordinates": [
                     120.71926999999998,
                     24.133161999999984
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6370,
-            "name": "健民活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區大里區健民路(健民活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.73095,
-                    24.088672999999986
                 ]
             },
             "condition": 2,
@@ -2933,6 +2870,48 @@
                 "coordinates": [
                     120.643135,
                     24.109821000000007
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6420,
+            "name": "臺中市大里區大智路558號旁",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區大智路558號旁",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.69010000000002,
+                    24.122508999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6421,
+            "name": "社區公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區吉隆路與日新路口(社區公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.69228000000001,
+                    24.118334000000004
                 ]
             },
             "condition": 2,
