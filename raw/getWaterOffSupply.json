@@ -2919,6 +2919,27 @@
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
+        },
+        {
+            "id": 6422,
+            "name": "健民活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區大里區健民路(健民活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13439707.876988173,
+                    2764217.0291163656
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
         }
     ]
 }
