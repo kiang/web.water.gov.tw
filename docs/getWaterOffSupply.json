@@ -380,27 +380,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6261,
-            "name": "北區國豐街61號(錦洲里辦公處旁)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北區北區國豐街61號(錦洲里辦公處旁)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.69588500000002,
-                    24.157811999999986
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6262,
             "name": "北屯區國校巷與進化北路口",
             "district": 4,
@@ -413,27 +392,6 @@
                 "coordinates": [
                     120.69067399999999,
                     24.163094999999984
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6263,
-            "name": "北屯區崇興路一段38號(北屯里辦公處)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市北屯區北屯區崇興路一段38號(北屯里辦公處)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.691086,
-                    24.165948999999983
                 ]
             },
             "condition": 2,
@@ -2837,27 +2795,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6417,
-            "name": "五光國小",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區光明路40號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.64672,
-                    24.094540000000002
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6418,
             "name": "天德宮廣場",
             "district": 4,
@@ -2933,6 +2870,48 @@
                 "coordinates": [
                     120.73095,
                     24.088672999999986
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6423,
+            "name": "北屯區崇興路一段38號(北屯里辦公處)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區崇興路一段38號(北屯里辦公處)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.691086,
+                    24.165948999999983
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6424,
+            "name": "五光國小",
+            "district": 4,
+            "division": 17,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市烏日區烏日區光明路40號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.64672,
+                    24.094540000000002
                 ]
             },
             "condition": 2,
