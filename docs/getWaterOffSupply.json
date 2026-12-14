@@ -1377,8 +1377,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    0,
-                    0
+                    120.71854,
+                    24.126379999999987
                 ]
             },
             "condition": 2,
@@ -1461,8 +1461,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    0,
-                    0
+                    120.69967,
+                    24.10568999999998
                 ]
             },
             "condition": 2,
@@ -1545,8 +1545,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    120.71807,
-                    24.122879999999988
+                    120.72137,
+                    24.121445
                 ]
             },
             "condition": 2,
@@ -1566,8 +1566,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    120.72154,
-                    24.122632999999993
+                    120.7209,
+                    24.12249399999999
                 ]
             },
             "condition": 2,
@@ -1692,8 +1692,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    120.68719,
-                    24.106774999999985
+                    120.68645000000001,
+                    24.106834000000003
                 ]
             },
             "condition": 2,
@@ -1745,27 +1745,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6360,
-            "name": "光明光華里活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區大興十一街207號旁(光明光華里活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.72946,
-                    24.153283999999996
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6361,
             "name": "臺中市屯區藝文中心",
             "district": 4,
@@ -1778,27 +1757,6 @@
                 "coordinates": [
                     120.73384000000001,
                     24.15618499999999
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6362,
-            "name": "坪林森林公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中山路二段401號旁(坪林森林公園)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.72822000000001,
-                    24.149957999999998
                 ]
             },
             "condition": 2,
@@ -1839,8 +1797,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    120.73159,
-                    24.141947000000002
+                    120.73253,
+                    24.141684999999995
                 ]
             },
             "condition": 2,
@@ -2933,6 +2891,48 @@
                 "coordinates": [
                     120.72366,
                     24.144894
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6449,
+            "name": "坪林森林公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中山路二段401號旁(坪林森林公園)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.72822000000001,
+                    24.149957999999998
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6450,
+            "name": "光明光華里活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區大興十一街207號旁(光明光華里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.72946,
+                    24.153283999999996
                 ]
             },
             "condition": 2,
