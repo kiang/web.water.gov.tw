@@ -485,27 +485,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6274,
-            "name": "東區立德東街45-1號(南門福神祠)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市東區東區立德東街45-1號(南門福神祠)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435024.666010499,
-                    2768868.8227689397
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6275,
             "name": "東區互助街27號(新庄里辦公處旁)",
             "district": 4,
@@ -539,27 +518,6 @@
                 "coordinates": [
                     13434535.973445915,
                     2770587.66509144
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6282,
-            "name": "南區合作街6號(長春里活動中心)",
-            "district": 4,
-            "division": 246,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市南區南區合作街6號(長春里活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13433973.81001741,
-                    2769696.0781452623
                 ]
             },
             "condition": 2,
@@ -1671,8 +1629,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13434504.803988494,
-                    2767044.673493129
+                    13434747.035200462,
+                    2767054.0644619577
                 ]
             },
             "condition": 2,
@@ -1745,27 +1703,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6355,
-            "name": "國光花市停車場",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區德芳南路422號對面停車場(國光花市停車場)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    0,
-                    -7.081154551613622e-10
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6356,
             "name": "東興活動中心",
             "district": 4,
@@ -1797,8 +1734,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13433521.85288479,
-                    2766559.521773949
+                    13433284.7423694,
+                    2767132.6073315223
                 ]
             },
             "condition": 2,
@@ -1892,27 +1829,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6364,
-            "name": "豐年公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區大源二街與中山路二段541巷口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438896.357900288,
-                    2771074.0399987744
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6365,
             "name": "圖書館太平坪林分館",
             "district": 4,
@@ -1955,48 +1871,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6367,
-            "name": "東平活動中心",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中和街32號(東平活動中心)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438706.001571031,
-                    2769801.47036144
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6368,
-            "name": "東平國小前",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區中興東路213號（東平國小前）",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13438872.980807222,
-                    2769530.184432656
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6369,
             "name": "太平區運動場",
             "district": 4,
@@ -2007,8 +1881,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13438407.665335704,
-                    2769642.8943805634
+                    13438448.8535473,
+                    2769428.3314463943
                 ]
             },
             "condition": 2,
@@ -2891,6 +2765,174 @@
                 "coordinates": [
                     13435186.07927215,
                     2769648.749465043
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6441,
+            "name": "東區立德東街45-1號(南門福神祠)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市東區東區立德東街45-1號(南門福神祠)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435024.666010499,
+                    2768868.8227689397
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6442,
+            "name": "東山路一段138巷8弄1號對面公園小綠地",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市北屯區北屯區東山路一段138巷8弄1號對面公園小綠地",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436569.780542709,
+                    2774006.2738434197
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6443,
+            "name": "南區合作街6號(長春里活動中心)",
+            "district": 4,
+            "division": 246,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市南區南區合作街6號(長春里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13433973.81001741,
+                    2769696.0781452623
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6444,
+            "name": "新福里活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區振福路300巷1號(新福里活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13436990.568217909,
+                    2771712.437714203
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6445,
+            "name": "東平活動中心",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中和街32號(東平活動中心)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438706.001571031,
+                    2769801.47036144
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6446,
+            "name": "國光花市停車場",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區德芳南路422號對面停車場(國光花市停車場)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13434400.163667148,
+                    2766088.531684196
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6447,
+            "name": "東平國小前",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區中興東路213號（東平國小前）",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438872.980807222,
+                    2769530.184432656
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6448,
+            "name": "豐年公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區大源二街與中山路二段541巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13438896.357900288,
+                    2771074.0399987744
                 ]
             },
             "condition": 2,
