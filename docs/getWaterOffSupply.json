@@ -477,7 +477,7 @@
                     24.129539999999988
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1338,7 +1338,7 @@
                     24.138599999999997
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1695,7 +1695,7 @@
                     24.106834000000003
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2115,7 +2115,7 @@
                     24.09275
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2598,7 +2598,7 @@
                     24.11331
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2724,7 +2724,7 @@
                     24.133209999999995
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2766,7 +2766,7 @@
                     24.168928000000008
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2808,7 +2808,7 @@
                     24.15012699999999
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2878,27 +2878,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6448,
-            "name": "豐年公園",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市太平區臺中市太平區大源二街與中山路二段541巷口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.72366,
-                    24.144894
-                ]
-            },
-            "condition": 0,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6449,
             "name": "坪林森林公園",
             "district": 4,
@@ -2935,6 +2914,27 @@
                 ]
             },
             "condition": 0,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6451,
+            "name": "豐年公園",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市太平區臺中市太平區大源二街與中山路二段541巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.72366,
+                    24.144894
+                ]
+            },
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
