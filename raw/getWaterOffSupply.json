@@ -99,7 +99,7 @@
                     2774725.203115011
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -414,7 +414,7 @@
                     2770169.128875583
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -540,7 +540,7 @@
                     2769181.569423526
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -561,7 +561,7 @@
                     2769041.906043771
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -582,7 +582,7 @@
                     2768829.0590178818
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -666,7 +666,7 @@
                     2768736.35864202
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1107,7 +1107,7 @@
                     2768548.520095214
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1128,7 +1128,7 @@
                     2768068.688253845
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1149,7 +1149,7 @@
                     2769214.015418214
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1233,7 +1233,7 @@
                     2772466.1539741405
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1275,7 +1275,7 @@
                     2770947.90068019
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1590,7 +1590,7 @@
                     2767532.5235051177
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1611,7 +1611,7 @@
                     2767054.0644619577
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1632,7 +1632,7 @@
                     2766878.5640430334
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1674,7 +1674,7 @@
                     2766431.711562215
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1695,7 +1695,7 @@
                     2767107.483327158
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1716,7 +1716,7 @@
                     2767132.6073315223
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2178,7 +2178,7 @@
                     2765555.1178031075
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2325,7 +2325,7 @@
                     2767834.2663685624
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2577,7 +2577,7 @@
                     2767221.5173609885
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2640,7 +2640,7 @@
                     2772309.1369146123
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2703,7 +2703,7 @@
                     2769648.749465043
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2745,7 +2745,7 @@
                     2774006.2738434197
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
