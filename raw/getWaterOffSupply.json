@@ -393,7 +393,7 @@
                     2770590.4708224228
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -456,7 +456,7 @@
                     2768963.231589926
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -477,7 +477,7 @@
                     2769201.085803221
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -498,7 +498,7 @@
                     2769754.8732521213
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -666,7 +666,7 @@
                     2768736.35864202
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -792,7 +792,7 @@
                     2768074.0548730893
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -834,7 +834,7 @@
                     2766679.7716496587
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -855,7 +855,7 @@
                     2767572.5278824246
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1380,28 +1380,7 @@
                     2768815.6418241314
                 ]
             },
-            "condition": 0,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6339,
-            "name": "內新國小側門",
-            "district": 4,
-            "division": 26,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市大里區臺中市大里區日新路與新仁路轉角(內新國小側門)",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13435715.960048325,
-                    2767092.2381985877
-                ]
-            },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1632,7 +1611,7 @@
                     2767054.0644619577
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1674,7 +1653,7 @@
                     2766124.020085304
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1716,7 +1695,7 @@
                     2767107.483327158
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2115,7 +2094,7 @@
                     2764714.1803753017
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2346,7 +2325,7 @@
                     2767834.2663685624
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2493,7 +2472,7 @@
                     2772614.1443057964
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2598,7 +2577,7 @@
                     2767221.5173609885
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2640,7 +2619,7 @@
                     2772455.53971747
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2661,7 +2640,7 @@
                     2772309.1369146123
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2724,7 +2703,7 @@
                     2769648.749465043
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2934,7 +2913,28 @@
                     2771074.0399987744
                 ]
             },
-            "condition": 1,
+            "condition": 0,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6452,
+            "name": "內新國小側門",
+            "district": 4,
+            "division": 26,
+            "contact": null,
+            "phone": null,
+            "address": "臺中市大里區臺中市大里區日新路與新仁路轉角(內新國小側門)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13435715.960048325,
+                    2767092.2381985877
+                ]
+            },
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
