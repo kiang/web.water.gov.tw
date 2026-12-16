@@ -78,7 +78,7 @@
                     2774672.1242084
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1212,7 +1212,7 @@
                     2772531.7917219396
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1317,7 +1317,7 @@
                     2770373.821080624
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1338,7 +1338,7 @@
                     2770306.240639595
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1359,7 +1359,7 @@
                     2769667.290580392
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1464,7 +1464,7 @@
                     2767699.981536442
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1485,7 +1485,7 @@
                     2767799.1399793774
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1548,7 +1548,7 @@
                     2768341.6563636563
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2157,7 +2157,7 @@
                     2765279.6375202993
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2787,7 +2787,7 @@
                     2771712.437714203
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2829,7 +2829,7 @@
                     2766088.531684196
                 ]
             },
-            "condition": 1,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
