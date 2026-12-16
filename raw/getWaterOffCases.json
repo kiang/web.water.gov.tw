@@ -603,7 +603,7 @@
         "startTime": "14:23:00",
         "lastUpdatedTime": "2026-12-16T06:23:51.121+0000",
         "endTime": "20:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": {
@@ -5387,7 +5387,7 @@
         "startTime": "08:30:00",
         "lastUpdatedTime": "2026-12-15T08:44:16.093+0000",
         "endTime": "18:30:00",
-        "category": 2,
+        "category": 1,
         "type": 2,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": {
@@ -5689,7 +5689,7 @@
         "startTime": "16:07:00",
         "lastUpdatedTime": "2026-12-16T08:07:09.232+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -5891,7 +5891,7 @@
         "startTime": "16:36:00",
         "lastUpdatedTime": "2026-12-16T08:36:54.736+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -7719,7 +7719,7 @@
         "startTime": "17:00:00",
         "lastUpdatedTime": "2026-12-16T08:53:25.188+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -7733,7 +7733,7 @@
         "startTime": "16:55:00",
         "lastUpdatedTime": "2026-12-16T08:55:14.210+0000",
         "endTime": "19:30:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": {
@@ -8467,7 +8467,7 @@
         "startTime": "17:25:00",
         "lastUpdatedTime": "2026-12-16T09:25:39.943+0000",
         "endTime": "18:30:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -8525,7 +8525,7 @@
         "startTime": "18:09:00",
         "lastUpdatedTime": "2026-12-16T10:09:41.544+0000",
         "endTime": "21:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -69587,7 +69587,7 @@
         "startTime": "09:00:00",
         "lastUpdatedTime": "2026-12-16T07:17:55.712+0000",
         "endTime": "20:00:00",
-        "category": 2,
+        "category": 1,
         "type": 2,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -75916,88 +75916,6 @@
         "isSchedule": false
     },
     {
-        "no": "202612160009",
-        "endDate": "2026-12-15T16:00:00.000+0000",
-        "actualEndTime": "2026-12-16T01:09:38.932+0000",
-        "waterOffArea": {
-            "type": "MultiPolygon",
-            "coordinates": [
-                [
-                    [
-                        [
-                            13433800.555148326,
-                            2743733.8533980865
-                        ],
-                        [
-                            13433811.60268757,
-                            2743795.361319285
-                        ],
-                        [
-                            13433928.049722847,
-                            2743830.8925941517
-                        ],
-                        [
-                            13433939.09726209,
-                            2743860.153644042
-                        ],
-                        [
-                            13433934.319947822,
-                            2743881.950140389
-                        ],
-                        [
-                            13433967.163983414,
-                            2743907.6282045785
-                        ],
-                        [
-                            13433983.58600121,
-                            2743931.514775918
-                        ],
-                        [
-                            13434110.483411448,
-                            2743815.963487065
-                        ],
-                        [
-                            13434111.379157873,
-                            2743768.1903443867
-                        ],
-                        [
-                            13434068.980493747,
-                            2743749.0810873155
-                        ],
-                        [
-                            13433970.746969117,
-                            2743735.644890937
-                        ],
-                        [
-                            13433953.130622754,
-                            2743750.2754158825
-                        ],
-                        [
-                            13433930.736962125,
-                            2743739.8250409216
-                        ],
-                        [
-                            13433827.12895894,
-                            2743713.84839459
-                        ],
-                        [
-                            13433800.555148326,
-                            2743733.8533980865
-                        ]
-                    ]
-                ]
-            ]
-        },
-        "startTime": "09:07:00",
-        "lastUpdatedTime": "2026-12-16T01:09:38.932+0000",
-        "endTime": "10:30:00",
-        "category": 1,
-        "type": 1,
-        "startDate": "2026-12-15T16:00:00.000+0000",
-        "pressureDownArea": null,
-        "isSchedule": false
-    },
-    {
         "no": "202612160010",
         "endDate": "2026-12-15T16:00:00.000+0000",
         "actualEndTime": "2026-12-16T04:02:04.753+0000",
@@ -81475,7 +81393,7 @@
         "startTime": "11:39:00",
         "lastUpdatedTime": "2026-12-16T08:22:56.869+0000",
         "endTime": "20:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -88617,7 +88535,7 @@
         "startTime": "14:30:00",
         "lastUpdatedTime": "2026-12-16T06:09:44.052+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-15T16:00:00.000+0000",
         "pressureDownArea": null,
