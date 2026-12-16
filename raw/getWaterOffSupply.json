@@ -435,7 +435,7 @@
                     2770092.156518529
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1443,7 +1443,7 @@
                     2766292.194739017
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1506,7 +1506,7 @@
                     2767951.964741841
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1527,7 +1527,7 @@
                     2768213.7095908425
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -1569,7 +1569,7 @@
                     2768769.2916072165
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2006,8 +2006,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13444038.20518003,
-                    2765948.2862145607
+                    13444122.807993034,
+                    2766059.141007557
                 ]
             },
             "condition": 0,
@@ -2031,7 +2031,7 @@
                     2765141.960173509
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2052,7 +2052,7 @@
                     2763943.7672797544
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2199,7 +2199,7 @@
                     2765080.0118605667
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2237,8 +2237,8 @@
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13435460.481816955,
-                    2762793.7055709376
+                    13435515.584964897,
+                    2762825.0409487146
                 ]
             },
             "condition": 0,
@@ -2325,7 +2325,7 @@
                     2767834.2663685624
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -2640,7 +2640,7 @@
                     2772309.1369146123
                 ]
             },
-            "condition": 0,
+            "condition": 1,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
