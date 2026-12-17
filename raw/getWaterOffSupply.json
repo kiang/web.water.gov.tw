@@ -275,27 +275,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6466,
-            "name": "小港區公所",
-            "district": 7,
-            "division": 1,
-            "contact": null,
-            "phone": null,
-            "address": "高雄市小港區港南里小港路158號",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13395969.335860588,
-                    2579523.8300333284
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6467,
             "name": "公園街與公園二街交叉口",
             "district": 7,
@@ -329,6 +308,90 @@
                 "coordinates": [
                     13391733.629235901,
                     2585661.473533916
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6469,
+            "name": "高雄市召會",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市苓雅區高雄市苓雅區華堂里四維三路127號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13392544.480406841,
+                    2585908.087723062
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6470,
+            "name": "德昌路口",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市前鎮區高雄市前鎮區德昌里德昌路和德昌路2巷交叉人行道",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13393944.434323058,
+                    2581299.3597857733
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6471,
+            "name": "鎮州路175巷口",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市前鎮區高雄市前鎮區前鎮里鎮州路和鎮州175巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13392729.938678503,
+                    2582360.0906615974
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6472,
+            "name": "小港路160巷",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市小港區高雄市小港區港南里小港路160巷",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    13395964.883080956,
+                    2579553.002739972
                 ]
             },
             "condition": 2,
