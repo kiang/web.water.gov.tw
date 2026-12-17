@@ -1,357 +1,337 @@
 {
-    "supply": [
+    "supply": [],
+    "notsupply": [
         {
-            "id": 6309,
-            "name": "廣停三停車場",
-            "district": 4,
-            "division": 17,
+            "id": 6453,
+            "name": "南成里和成路和南和一路交叉口",
+            "district": 7,
+            "division": 27,
             "contact": null,
             "phone": null,
-            "address": "臺中市烏日區烏日區三榮北一路與三榮八路交叉口",
+            "address": "高雄市鳳山區高雄市鳳山區南成里和成路和南和一路交叉口",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13425529.558723796,
-                    2766583.1814126265
+                    13395847.441018168,
+                    2582545.285449768
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6310,
-            "name": "烏日朝天宮",
-            "district": 4,
-            "division": 17,
+            "id": 6454,
+            "name": "鳳鼻頭鳳鳴宮",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市烏日區烏日區公園路401號",
+            "address": "高雄市小港區高雄市小港區鳳鳴里丹山三路83號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13427536.203864835,
-                    2765966.091221782
+                    13398285.894463995,
+                    2573125.6353458357
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6311,
-            "name": "烏日國中旁",
-            "district": 4,
-            "division": 17,
+            "id": 6455,
+            "name": "國立高雄科技大學 旗津校區",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市烏日區烏日區公園路與榮泰街口",
+            "address": "高雄市旗津區慈愛里中洲三路482號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13427148.812036874,
-                    2766213.7780507696
+                    13388689.041162707,
+                    2584775.5016074423
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6312,
-            "name": "自治公園對面",
-            "district": 4,
-            "division": 17,
+            "id": 6456,
+            "name": "中門里里長服務處",
+            "district": 7,
+            "division": 27,
             "contact": null,
             "phone": null,
-            "address": "臺中市烏日區公園路與五光路口",
+            "address": "高雄市林園區高雄市林園區中門里海墘路61巷11號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13428302.527239457,
-                    2765842.3102559075
+                    13399072.923263902,
+                    2572218.280556783
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6313,
-            "name": "烏日區圖書館",
-            "district": 4,
-            "division": 17,
+            "id": 6457,
+            "name": "台灣電力公司高雄區營業處",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市烏日區烏日區興祥街121號",
+            "address": "高雄市鼓山區光化里鼓山二路39號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13429305.627170995,
-                    2766734.652732342
+                    13389693.142969662,
+                    2587636.2988627115
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6315,
-            "name": "仁德活動中心",
-            "district": 4,
-            "division": 17,
+            "id": 6458,
+            "name": "林園龔厝里三清殿",
+            "district": 7,
+            "division": 27,
             "contact": null,
             "phone": null,
-            "address": "臺中市烏日區烏日區信義街116號",
+            "address": "高雄市林園區高雄市林園區龔厝里前厝路4巷9號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13429612.31236813,
-                    2766248.656964575
+                    13399831.454274166,
+                    2572635.4407254313
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6319,
-            "name": "大肚區中和里活動中心",
-            "district": 4,
-            "division": 19,
+            "id": 6459,
+            "name": "前鎮區草衙等四里聯合活動中心",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市大肚區台中市大肚區中和里南榮路299號",
+            "address": "高雄市前鎮區草衙里后安路152號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13422290.384180691,
-                    2767119.4355183677
+                    13394238.317778751,
+                    2580539.6007873677
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6320,
-            "name": "大肚區王田里",
-            "district": 4,
-            "division": 19,
+            "id": 6460,
+            "name": "前鎮區公所",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市大肚區大肚區王田里興和路262號",
+            "address": "高雄市前鎮區平等里康定路151號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13422777.295633422,
-                    2768126.2575383643
+                    13393779.681476684,
+                    2582102.6781595303
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6321,
-            "name": "大肚區王田里王福街",
-            "district": 4,
-            "division": 19,
+            "id": 6461,
+            "name": "林園林家里龍潭寺",
+            "district": 7,
+            "division": 27,
             "contact": null,
             "phone": null,
-            "address": "臺中市大肚區台中市大肚區王田里王福街500號",
+            "address": "高雄市林園區高雄市林園區林家里林家路270巷18號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13422183.29483055,
-                    2768548.520095214
+                    13400404.749651754,
+                    2573038.3921803236
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6322,
-            "name": "大肚區王田里王福街1號(台茂公司廣場)",
-            "district": 4,
-            "division": 19,
+            "id": 6462,
+            "name": "旗津區公所",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市大肚區大肚區王田路王福街1號",
+            "address": "高雄市旗津區南汕里旗津三路2號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13423283.799316533,
-                    2768068.688253845
+                    13390014.411020093,
+                    2582559.3921686853
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6323,
-            "name": "大肚區社腳里",
-            "district": 4,
-            "division": 19,
+            "id": 6463,
+            "name": "鹽埕區公所",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市大肚區台中市大肚區社腳里沙田路一段710巷12號",
+            "address": "高雄市鹽埕區光明里大仁路6號9樓",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13420301.55015818,
-                    2769214.015418214
+                    13390251.966813443,
+                    2586719.227056753
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6324,
-            "name": "大肚區福山里",
-            "district": 4,
-            "division": 19,
+            "id": 6464,
+            "name": "龍泉寺",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市大肚區台中市大肚區福山里王福街988巷77號",
+            "address": "高雄市鼓山區龍井里鼓山三路51巷底",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13421278.935287347,
-                    2768971.6479079006
+                    13388415.195215356,
+                    2592905.742007892
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6325,
-            "name": "大肚區營埔里",
-            "district": 4,
-            "division": 19,
+            "id": 6465,
+            "name": "鼓山中學",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市大肚區台中市大肚區營埔里營埔二街52號旁",
+            "address": "高雄市鼓山區龍井里青泉街107巷對面",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13420466.859602008,
-                    2768223.223232798
+                    13388799.915375536,
+                    2590113.9972744305
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6413,
-            "name": "烏日正和書院",
-            "district": 4,
-            "division": 17,
+            "id": 6466,
+            "name": "小港區公所",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市烏日區烏日區三榮路二段420號",
+            "address": "高雄市小港區港南里小港路158號",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13424662.491210006,
-                    2766673.185932698
+                    13395969.335860588,
+                    2579523.8300333284
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6418,
-            "name": "天德宮廣場",
-            "district": 4,
-            "division": 17,
+            "id": 6467,
+            "name": "公園街與公園二街交叉口",
+            "district": 7,
+            "division": 27,
             "contact": null,
             "phone": null,
-            "address": "臺中市烏日區烏日區中山路1段144號",
+            "address": "高雄市鳳山區高雄市鳳山區大德里公園街與公園二街交叉口",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13429932.35590416,
-                    2766795.997815299
+                    13394998.629900869,
+                    2582224.089554421
                 ]
             },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
         },
         {
-            "id": 6424,
-            "name": "五光國小",
-            "district": 4,
-            "division": 17,
+            "id": 6468,
+            "name": "四維香花公園",
+            "district": 7,
+            "division": 1,
             "contact": null,
             "phone": null,
-            "address": "臺中市烏日區烏日區光明路40號",
+            "address": "高雄市苓雅區鼓中里四維四路和文武三街交叉",
             "location": {
                 "type": "Point",
                 "coordinates": [
-                    13430331.436278654,
-                    2764932.458797433
+                    13391733.629235901,
+                    2585661.473533916
                 ]
             },
-            "condition": 0,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
-            "id": 6427,
-            "name": "五光社區老人活動中心",
-            "district": 4,
-            "division": 17,
-            "contact": null,
-            "phone": null,
-            "address": "臺中市烏日區烏日區五光路107號對面",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    13431259.84083187,
-                    2764972.212626052
-                ]
-            },
-            "condition": 0,
+            "condition": 2,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
