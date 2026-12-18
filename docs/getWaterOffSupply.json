@@ -359,27 +359,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6471,
-            "name": "鎮州路175巷口",
-            "district": 7,
-            "division": 1,
-            "contact": null,
-            "phone": null,
-            "address": "高雄市前鎮區高雄市前鎮區前鎮里鎮州路和鎮州175巷口",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.30894,
-                    22.58875
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6472,
             "name": "小港路160巷",
             "district": 7,
@@ -392,6 +371,27 @@
                 "coordinates": [
                     120.338,
                     22.565466000000008
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6473,
+            "name": "警善堂",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市前鎮區高雄市前鎮區前鎮里鎮州路和鎮州175巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.30894,
+                    22.58875
                 ]
             },
             "condition": 2,
