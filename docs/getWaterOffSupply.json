@@ -483,6 +483,27 @@
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
+        },
+        {
+            "id": 6483,
+            "name": "小港中天寶殿",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市小港區三苓里漢民路和二苓路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.351166,
+                    22.565452999999994
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
         }
     ]
 }
