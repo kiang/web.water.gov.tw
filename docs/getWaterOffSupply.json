@@ -399,6 +399,90 @@
             "groupId": null,
             "interfaceNumber": null,
             "meterSetting": 0
+        },
+        {
+            "id": 6479,
+            "name": "鼓山國小(紀念公園)",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市鼓山區高雄市鼓山區鼓波街和臨海二路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.27196500000001,
+                    22.62325899999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6480,
+            "name": "順利永樂",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市小港區高雄市小港區永順街和樂利路交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.35715500000002,
+                    22.569085999999995
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6481,
+            "name": "廣濟宮空地",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市旗津區高雄市旗津區中興里旗津二路255號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.294815,
+                    22.57625999999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6482,
+            "name": "崇善兒童遊戲場",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市小港區高雄市小港區崇本街和崇善街交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.33379,
+                    22.571498999999996
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
         }
     ]
 }
