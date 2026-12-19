@@ -254338,7 +254338,7 @@
         "startTime": "08:30:00",
         "lastUpdatedTime": "2026-12-18T02:01:58.215+0000",
         "endTime": "18:30:00",
-        "category": 2,
+        "category": 1,
         "type": 2,
         "startDate": "2026-12-18T16:00:00.000+0000",
         "pressureDownArea": {
@@ -267800,7 +267800,7 @@
         "startTime": "16:17:00",
         "lastUpdatedTime": "2026-12-19T08:17:37.336+0000",
         "endTime": "20:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-18T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -267867,6 +267867,52 @@
         "lastUpdatedTime": "2026-12-19T09:39:27.747+0000",
         "endTime": "19:30:00",
         "category": 1,
+        "type": 1,
+        "startDate": "2026-12-18T16:00:00.000+0000",
+        "pressureDownArea": null,
+        "isSchedule": false
+    },
+    {
+        "no": "202612190024",
+        "endDate": "2026-12-18T16:00:00.000+0000",
+        "actualEndTime": null,
+        "waterOffArea": {
+            "type": "MultiPolygon",
+            "coordinates": [
+                [
+                    [
+                        [
+                            120.1712711086657,
+                            22.99109598975942
+                        ],
+                        [
+                            120.17063471550729,
+                            22.986647859711315
+                        ],
+                        [
+                            120.1701256084946,
+                            22.984339825390403
+                        ],
+                        [
+                            120.1740523824691,
+                            22.983696824311433
+                        ],
+                        [
+                            120.17504232738217,
+                            22.990618636479265
+                        ],
+                        [
+                            120.1712711086657,
+                            22.99109598975942
+                        ]
+                    ]
+                ]
+            ]
+        },
+        "startTime": "18:20:00",
+        "lastUpdatedTime": "2026-12-19T10:20:50.282+0000",
+        "endTime": "22:00:00",
+        "category": 2,
         "type": 1,
         "startDate": "2026-12-18T16:00:00.000+0000",
         "pressureDownArea": null,
