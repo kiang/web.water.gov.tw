@@ -254,27 +254,6 @@
             "meterSetting": 0
         },
         {
-            "id": 6465,
-            "name": "鼓山中學",
-            "district": 7,
-            "division": 1,
-            "contact": null,
-            "phone": null,
-            "address": "高雄市鼓山區龍井里青泉街107巷對面",
-            "location": {
-                "type": "Point",
-                "coordinates": [
-                    120.273636,
-                    22.653046
-                ]
-            },
-            "condition": 2,
-            "waterTruckApi": true,
-            "groupId": null,
-            "interfaceNumber": null,
-            "meterSetting": 0
-        },
-        {
             "id": 6467,
             "name": "公園街與公園二街交叉口",
             "district": 7,
@@ -518,6 +497,27 @@
                 "coordinates": [
                     120.32669000000001,
                     22.579681000000004
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6485,
+            "name": "鼓山中學",
+            "district": 7,
+            "division": 1,
+            "contact": null,
+            "phone": null,
+            "address": "高雄市鼓山區龍井里青泉街109號對面",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.27396999999999,
+                    22.65324800000001
                 ]
             },
             "condition": 2,
