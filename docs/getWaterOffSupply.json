@@ -1,6 +1,5 @@
 {
-    "supply": [],
-    "notsupply": [
+    "supply": [
         {
             "id": 6453,
             "name": "南成里和成路和南和一路交叉口",
@@ -16,7 +15,7 @@
                     22.590286000000006
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -37,7 +36,7 @@
                     22.512138000000004
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -58,7 +57,7 @@
                     22.608781999999998
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -79,7 +78,7 @@
                     22.504608
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -100,7 +99,7 @@
                     22.632503999999983
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -121,7 +120,7 @@
                     22.50806999999999
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -142,7 +141,7 @@
                     22.573649999999986
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -163,7 +162,7 @@
                     22.58661499999998
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -184,7 +183,7 @@
                     22.51141399999999
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -205,7 +204,7 @@
                     22.590403
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -226,7 +225,7 @@
                     22.624900000000004
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -247,7 +246,7 @@
                     22.676188000000003
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -268,7 +267,7 @@
                     22.587621999999993
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -289,7 +288,7 @@
                     22.61612899999999
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -310,7 +309,7 @@
                     22.618174
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -331,7 +330,7 @@
                     22.579951999999984
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -352,7 +351,7 @@
                     22.565466000000008
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -373,7 +372,7 @@
                     22.58875
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -394,7 +393,7 @@
                     22.62325899999999
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -415,7 +414,7 @@
                     22.569085999999995
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -436,7 +435,7 @@
                     22.57625999999999
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -457,7 +456,7 @@
                     22.571498999999996
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -478,7 +477,7 @@
                     22.565452999999994
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -499,7 +498,7 @@
                     22.579681000000004
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
@@ -520,7 +519,7 @@
                     22.65324800000001
                 ]
             },
-            "condition": 2,
+            "condition": 0,
             "waterTruckApi": true,
             "groupId": null,
             "interfaceNumber": null,
