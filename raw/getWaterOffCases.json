@@ -209423,7 +209423,7 @@
         "startTime": "08:00:00",
         "lastUpdatedTime": "2026-12-25T10:04:09.811+0000",
         "endTime": "19:30:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-24T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -237085,7 +237085,7 @@
         "startTime": "08:00:00",
         "lastUpdatedTime": "2026-12-24T03:24:33.493+0000",
         "endTime": "18:30:00",
-        "category": 2,
+        "category": 1,
         "type": 2,
         "startDate": "2026-12-24T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -237145,7 +237145,7 @@
         "startTime": "08:30:00",
         "lastUpdatedTime": "2026-12-24T14:56:18.958+0000",
         "endTime": "18:30:00",
-        "category": 2,
+        "category": 1,
         "type": 2,
         "startDate": "2026-12-24T16:00:00.000+0000",
         "pressureDownArea": {
@@ -238141,7 +238141,7 @@
         "startTime": "11:00:00",
         "lastUpdatedTime": "2026-12-25T02:03:33.575+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-24T16:00:00.000+0000",
         "pressureDownArea": {
@@ -238882,7 +238882,7 @@
     {
         "no": "202612250018",
         "endDate": "2026-12-24T16:00:00.000+0000",
-        "actualEndTime": null,
+        "actualEndTime": "2026-12-25T10:25:36.875+0000",
         "waterOffArea": {
             "type": "MultiPolygon",
             "coordinates": [
@@ -238925,9 +238925,9 @@
             ]
         },
         "startTime": "11:51:00",
-        "lastUpdatedTime": "2026-12-25T03:51:57.635+0000",
+        "lastUpdatedTime": "2026-12-25T10:25:36.875+0000",
         "endTime": "20:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-24T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -239893,7 +239893,7 @@
         "startTime": "14:55:00",
         "lastUpdatedTime": "2026-12-25T07:06:22.319+0000",
         "endTime": "18:30:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-24T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -242657,7 +242657,7 @@
         "startTime": "16:30:00",
         "lastUpdatedTime": "2026-12-25T08:09:24.319+0000",
         "endTime": "20:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-24T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -242869,6 +242869,84 @@
         "type": 1,
         "startDate": "2026-12-24T16:00:00.000+0000",
         "pressureDownArea": null,
+        "isSchedule": false
+    },
+    {
+        "no": "202612250037",
+        "endDate": "2026-12-24T16:00:00.000+0000",
+        "actualEndTime": null,
+        "waterOffArea": null,
+        "startTime": "18:30:00",
+        "lastUpdatedTime": "2026-12-25T10:17:26.636+0000",
+        "endTime": "23:00:00",
+        "category": 2,
+        "type": 1,
+        "startDate": "2026-12-24T16:00:00.000+0000",
+        "pressureDownArea": {
+            "type": "MultiPolygon",
+            "coordinates": [
+                [
+                    [
+                        [
+                            13448113.388694724,
+                            2819975.7582536363
+                        ],
+                        [
+                            13448156.384523135,
+                            2819681.9534261655
+                        ],
+                        [
+                            13448411.970836462,
+                            2819655.678197692
+                        ],
+                        [
+                            13448636.504607052,
+                            2819865.8800254767
+                        ],
+                        [
+                            13448775.046720818,
+                            2819787.0543400575
+                        ],
+                        [
+                            13448920.754805986,
+                            2820121.466338805
+                        ],
+                        [
+                            13448930.30943452,
+                            2821163.518013475
+                        ],
+                        [
+                            13448769.07507798,
+                            2821149.1860706713
+                        ],
+                        [
+                            13448624.56132138,
+                            2821005.8666426367
+                        ],
+                        [
+                            13448476.464579077,
+                            2820835.077657562
+                        ],
+                        [
+                            13448306.869922569,
+                            2821071.554713819
+                        ],
+                        [
+                            13448237.598865686,
+                            2820995.117685534
+                        ],
+                        [
+                            13448161.161837403,
+                            2820451.1010232856
+                        ],
+                        [
+                            13448113.388694724,
+                            2819975.7582536363
+                        ]
+                    ]
+                ]
+            ]
+        },
         "isSchedule": false
     }
 ]
