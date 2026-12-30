@@ -1,3 +1,2336 @@
 {
-    "supply": []
+    "supply": [],
+    "notsupply": [
+        {
+            "id": 6103,
+            "name": "石子瀨203-3號前",
+            "district": 6,
+            "division": 35,
+            "contact": "彭書聖",
+            "phone": "06-5973437",
+            "address": "臺南市大內區石林里石子瀨203-3號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.35806000000001,
+                    23.12405799999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0.5
+        },
+        {
+            "id": 6104,
+            "name": "內江里里長辦公室",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市大內區內江里內庄285號之3",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.36010999999999,
+                    23.117974999999994
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0.5
+        },
+        {
+            "id": 6105,
+            "name": "大內後堀福安宮",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市大內區內郭里24號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.37232999999999,
+                    23.117444999999986
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6106,
+            "name": "大內青果市場",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市大內區大內里1-49號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.35866000000001,
+                    23.118897999999994
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0.5
+        },
+        {
+            "id": 6107,
+            "name": "石湖里312號旁",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市大內區石湖里312號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.35522,
+                    23.126207
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6108,
+            "name": "石子瀨社區活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市大內區石城里114-66號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.35432,
+                    23.122170999999984
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6109,
+            "name": "山上區公所",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市山上區南洲里南洲325-1號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.35255000000001,
+                    23.103392000000003
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6110,
+            "name": "山上天后宮",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市山上區山上里121號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.35782,
+                    23.10275499999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6111,
+            "name": "苦瓜寮朝天宮",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市山上區明和里苦瓜寮157號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.349,
+                    23.105432999999984
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6112,
+            "name": "山上大庄福緣宮",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市山上區新莊里大庄2號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.35524999999998,
+                    23.09518399999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6114,
+            "name": "澄山里活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市左鎮區澄山里77-2號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.38633000000002,
+                    23.026126999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6115,
+            "name": "光和里活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市左鎮區光和里51-10號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.37952,
+                    23.06757699999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0.5
+        },
+        {
+            "id": 6116,
+            "name": "岡林教會",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市左鎮區岡林里岡林47號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.41699,
+                    23.010602999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6118,
+            "name": "礁坑里活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市新化區礁坑里150號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.36219,
+                    23.04284699999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0.5
+        },
+        {
+            "id": 6119,
+            "name": "新化武德殿",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市新化區東榮里和平街53號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.30885,
+                    23.033421999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6120,
+            "name": "新化那拔林慈天宮",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市新化區那拔里那拔林233號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.35213500000002,
+                    23.068138000000005
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6121,
+            "name": "新化山腳朝天宮",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市新化區山腳里頂山腳25號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.31273,
+                    23.020469999999982
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6122,
+            "name": "知義里天后宮",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市新化區知義里知母義170-1號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.31371000000001,
+                    23.023564999999994
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6123,
+            "name": "新化圖書館",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市新化區護國里中山路132號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.3107,
+                    23.038015000000005
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6124,
+            "name": "那拔及羊林里活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市新化區那拔里那拔林329號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.3503,
+                    23.06601999999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0.5
+        },
+        {
+            "id": 6125,
+            "name": "崙頂里活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市新化區崙頂里422號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.28766999999999,
+                    23.022832999999988
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6126,
+            "name": "大社活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市新市區大社里159號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.31798,
+                    23.08885799999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0.5
+        },
+        {
+            "id": 6127,
+            "name": "潭頂社區活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": "彭舒聖",
+            "phone": "06-5973437",
+            "address": "臺南市新市區潭頂里217-1號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.32455,
+                    23.077623000000006
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": "",
+            "meterSetting": 0
+        },
+        {
+            "id": 6486,
+            "name": "五王里-五王國小",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區中華二路150號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23695000000001,
+                    23.008996999999983
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6488,
+            "name": "光復里-復興路消防隊",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區復興路172號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24271,
+                    23.000039999999988
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6489,
+            "name": "勝利里-勝利里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區勝華街37巷39號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23393,
+                    23.005341999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6490,
+            "name": "神州里-永仁高中後面涼亭",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區忠孝路76巷49弄2號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24126,
+                    23.004710999999997
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6491,
+            "name": "保西代天府",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市歸仁區臺南市歸仁區大廟里大廟五街31號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.27771,
+                    22.99811599999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6492,
+            "name": "後甲南聖社區聯合活動中心",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區裕農路878號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24272000000002,
+                    22.98948
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6493,
+            "name": "台糖豐德加油站",
+            "district": 6,
+            "division": 35,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市山上區豐德里隙子口1-1號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.36757,
+                    23.078732000000002
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6494,
+            "name": "中興里-中興里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區中興街40號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24003000000002,
+                    23.006607
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6495,
+            "name": "虎尾里活動中心",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區富農街一段188巷10弄7號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23525999999998,
+                    22.981440999999982
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6496,
+            "name": "虎形山公園前",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市龍崎區臺南市龍崎區崎頂里新市子49號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.36014600000001,
+                    22.964418
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6497,
+            "name": "西橋里-西橋里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區中山南路43巷7號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.226685,
+                    23.012371000000005
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6498,
+            "name": "石嘈里民活動中心",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市龍崎區臺南市龍崎區石嘈里3鄰刺子崙13-3號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.403824,
+                    22.956558
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6499,
+            "name": "三甲三爺宮前",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市仁德區臺南市仁德區保安里三甲七街260號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23655,
+                    22.933265999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6500,
+            "name": "關廟五甲廟",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市關廟區臺南市關廟區五甲里南雄路1段803號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.33082999999999,
+                    22.951735
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6501,
+            "name": "崙頂福德祠",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市歸仁區臺南市歸仁區崙頂里崙頂街152號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.29659,
+                    22.958161999999994
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6502,
+            "name": "聖母廟",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市關廟區臺南市關廟區松腳里勝利街30號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.33488,
+                    22.957904999999997
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6503,
+            "name": "清水寺",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市關廟區臺南市關廟區布袋里南雄南路171號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.34810000000002,
+                    22.920399
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6504,
+            "name": "八甲代天府",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市歸仁區臺南市歸仁區八甲里大明三街9號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.298904,
+                    22.97614
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6505,
+            "name": "玉峯里活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市山上區玉峯里蚵壳潭35號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.388794,
+                    23.10098599999998
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6506,
+            "name": "南灣里-南灣里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區立興街83號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.264,
+                    23.002566999999992
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6507,
+            "name": "上崙廟",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市仁德區臺南市仁德區上崙里德崙路456號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.26164,
+                    22.94183199999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6508,
+            "name": "永康里-永康區農會",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區中山南路635號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.255135,
+                    23.025512999999997
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6509,
+            "name": "建東街大榕樹下",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區台南市東區建東街41號邊",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.236984,
+                    22.990401999999992
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6510,
+            "name": "復華里-永信國小",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區復華七街166號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24793000000001,
+                    23.016144
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6511,
+            "name": "關帝廟",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市關廟區臺南市關廟區下湖里關新路一段580號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.30978400000001,
+                    22.989352999999994
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6512,
+            "name": "大坑里活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市新化區大坑里182號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.384735,
+                    23.009244999999996
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6513,
+            "name": "臺灣基督長老教會後甲教會",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區東區裕農路668巷32號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23682,
+                    22.986573999999997
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6514,
+            "name": "復興里-大台南天然氣",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區裕永路350號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.239716,
+                    22.994232
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6515,
+            "name": "鹽洲里-鹽洲里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區鹽行路100巷40弄16號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23382,
+                    23.04430799999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6516,
+            "name": "文聖公園",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區裕文路跟裕興街之間的文聖公園臨裕忠路人行道上",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24342000000001,
+                    22.983361999999993
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6517,
+            "name": "甲頂里-六甲頂公園",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區甲頂路150號對面",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.21894,
+                    23.019956999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6518,
+            "name": "復興社區發展協會",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區東區自由路3段268號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.237465,
+                    22.98067699999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6519,
+            "name": "安康里-安康里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區中華西街122巷62號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.22794,
+                    23.015403999999986
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6520,
+            "name": "仁壽宮",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市歸仁區臺南市歸仁區文化里文化街2段16號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.29292,
+                    22.96982399999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6521,
+            "name": "大橋里-大橋國小",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區大橋三街173號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.22656,
+                    23.020118999999994
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6522,
+            "name": "網寮里-里長辦公室前",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區永大一路255號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.25507,
+                    23.01642799999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6523,
+            "name": "復國里-復國里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區復國二路46號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24736,
+                    23.005021999999993
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6524,
+            "name": "永明里-永明街國民路口",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區永明街262號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.26276400000002,
+                    23.02447899999998
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6525,
+            "name": "三合里-忠孝運動公園",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區忠孝路250號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24291000000001,
+                    23.013725000000004
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6526,
+            "name": "崇德里活動中心",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區崇德七街30巷2號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.22807,
+                    22.975679999999986
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6527,
+            "name": "七甲廟",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市歸仁區臺南市歸仁區七甲里七甲一街136號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.294205,
+                    22.983850000000004
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6528,
+            "name": "六合里-六合里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區中華二路358巷43號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.22977999999999,
+                    23.009925999999993
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6529,
+            "name": "田厝水明殿",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市仁德區臺南市仁德區文賢里田厝二街86巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24284000000002,
+                    22.938699999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6530,
+            "name": "東灣里-三王代天府",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區大灣三街73巷36號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.26654,
+                    23.003654
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6531,
+            "name": "東智社區發展協會",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區長東街46巷8號里長辦公室對面(第一格停車格)",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.22916400000001,
+                    22.96371699999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6532,
+            "name": "大智里活動中心",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區德東街90號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23025,
+                    22.961493999999988
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6533,
+            "name": "朝天宮",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市歸仁區臺南市歸仁區保大路一段156號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.29454000000001,
+                    22.996221999999992
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6534,
+            "name": "裕聖里活動中心",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區裕文路286號裕聖公園對面的活動中心空地",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24641999999999,
+                    22.981685999999982
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6535,
+            "name": "王爺廟",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市關廟區臺南市關廟區北勢里成功路220號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.33234000000002,
+                    22.96453499999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6536,
+            "name": "西勢里-西勢國小",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區富強路一段278號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.27596,
+                    23.018790999999982
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6537,
+            "name": "崇成公園",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區崇明路與崇明二十四街口人行道",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.22581,
+                    22.966557999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6538,
+            "name": "二空新村",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市仁德區臺南市仁德區仁和里保華路128號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.22381,
+                    22.95891799999998
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6539,
+            "name": "清水祖師壇",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市關廟區臺南市關廟區東勢里旺萊路219號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.33668,
+                    22.955003999999988
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6540,
+            "name": "尚頂里-正南尚頂站",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區正南三路尚頂路口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23197,
+                    23.026301999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6541,
+            "name": "崑山里-崑山科大",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區崑大路195號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.25288400000001,
+                    22.998367000000002
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6542,
+            "name": "大灣里-大灣高中",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區文賢街與68巷巷口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.27148,
+                    23.005692000000007
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6543,
+            "name": "北極殿(仁德)",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市仁德區臺南市仁德區新田里新田二街118巷15號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.268074,
+                    22.95835699999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6544,
+            "name": "崇善里活動中心",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區仁和路70巷9號對面消防栓旁",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23004999999999,
+                    22.975566999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6545,
+            "name": "東橋里-東橋里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區東橋十街158號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.234505,
+                    23.022986999999986
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6546,
+            "name": "歸仁區公所",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市歸仁區臺南市歸仁區後市里中山路2段2號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.29396000000001,
+                    22.967228000000002
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6547,
+            "name": "成功里-開天聖明宮旁",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區中華路134巷77號旁",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.237144,
+                    23.00301399999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6548,
+            "name": "新樹里-樹仔腳福安宮",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區富強路二段306號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.2744,
+                    23.027396999999993
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6549,
+            "name": "仁德里活動中心",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市仁德區臺南市仁德區仁德里文心路138號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24186,
+                    22.974089999999986
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6550,
+            "name": "北興里-北灣北興里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區文賢街332號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.26799,
+                    23.012531000000003
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6551,
+            "name": "巴克禮紀念公園(文化中心對面)",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區中華東路三段332號文化中心對面",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.22149000000002,
+                    22.975158999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6552,
+            "name": "北灣里-大灣國聖宮廟前廣場",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區大同街100號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.269485,
+                    23.009337999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6553,
+            "name": "東聖里活動中心",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區台南市東區中華東路二段133巷17弄58號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.234856,
+                    22.985957999999993
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6554,
+            "name": "後壁厝觀音廟",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市仁德區臺南市仁德區德善路108巷31號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.25446000000001,
+                    22.948445999999986
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6555,
+            "name": "崇文暨崇成里聯合活動中心",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區崇德路691號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.22761,
+                    22.96841199999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6556,
+            "name": "鄉城陽光鎮社區",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區中華東路二段185巷40號前方步道",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23384,
+                    22.984592
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6557,
+            "name": "建國里-建國里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區復興路1巷3弄23號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24972500000001,
+                    22.99765599999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6558,
+            "name": "德高里活動中心",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區仁和路196號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23451,
+                    22.968728999999982
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6559,
+            "name": "鹽行里-鹽信站",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區中正二街、正南三路路口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23332,
+                    23.032938000000005
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6560,
+            "name": "二王里-二王廟",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區永二街395號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.24755,
+                    23.019559999999995
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6561,
+            "name": "太安宮",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市龍崎區臺南市龍崎區大坪里38號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.39049500000002,
+                    22.929709999999986
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6562,
+            "name": "昌隆里活動中心",
+            "district": 6,
+            "division": 35,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市善化區昌隆里東勢寮186號之5",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.41699,
+                    23.010602999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6563,
+            "name": "清水宮",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市歸仁區臺南市歸仁區南保里文化街3段206號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.28320000000001,
+                    22.97079299999999
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6564,
+            "name": "仁德太子明直宮",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市仁德區臺南市仁德區太子里太子路354號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.25709500000002,
+                    22.991567999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6565,
+            "name": "西灣里-西灣里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區永華路201巷12號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.25886499999999,
+                    23.01051499999998
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6566,
+            "name": "嘟嘟房停車場",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區自由路二段與仁和路139巷51弄交叉口",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23759500000001,
+                    22.97107099999998
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6567,
+            "name": "仁德區公所",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市仁德區臺南市仁德區中正路三段5號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.25167000000002,
+                    22.972449999999988
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6568,
+            "name": "武聖宮",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市歸仁區臺南市歸仁區看西里仁愛南街157號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.300804,
+                    22.962188999999988
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6569,
+            "name": "關廟山西宮",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市關廟區臺南市關廟區關廟里正義街37號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.32525,
+                    22.96172999999998
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6570,
+            "name": "鹽興里-鹽興里社教文化會館",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區正南八街1號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23281,
+                    23.038430999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6571,
+            "name": "六甲里北極殿廣場",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市歸仁區臺南市歸仁區六甲里民生十二街59巷1號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.277794,
+                    22.954513999999985
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6572,
+            "name": "新光代天府",
+            "district": 6,
+            "division": 37,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市關廟區臺南市關廟區新光里186號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.35858,
+                    22.974645999999982
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6573,
+            "name": "中華里-中華里活動中心",
+            "district": 6,
+            "division": 34,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市永康區臺南市永康區忠勇街51號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.23767,
+                    23.000128000000004
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        },
+        {
+            "id": 6574,
+            "name": "和平里活動中心",
+            "district": 6,
+            "division": 12,
+            "contact": null,
+            "phone": null,
+            "address": "臺南市東區臺南市東區文化路100號",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.232574,
+                    22.977021999999987
+                ]
+            },
+            "condition": 2,
+            "waterTruckApi": true,
+            "groupId": null,
+            "interfaceNumber": null,
+            "meterSetting": 0
+        }
+    ]
 }
