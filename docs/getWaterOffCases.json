@@ -5704,7 +5704,7 @@
     {
         "no": "202612300077",
         "endDate": "2026-12-29T16:00:00.000+0000",
-        "actualEndTime": null,
+        "actualEndTime": "2026-12-30T10:54:51.136+0000",
         "waterOffArea": {
             "type": "MultiPolygon",
             "coordinates": [
@@ -5759,9 +5759,9 @@
             ]
         },
         "startTime": "15:00:00",
-        "lastUpdatedTime": "2026-12-30T09:31:19.557+0000",
+        "lastUpdatedTime": "2026-12-30T10:54:51.136+0000",
         "endTime": "21:30:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -6103,7 +6103,7 @@
         "startTime": "15:14:00",
         "lastUpdatedTime": "2026-12-30T07:14:48.797+0000",
         "endTime": "18:30:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -6653,7 +6653,7 @@
         "startTime": "16:10:00",
         "lastUpdatedTime": "2026-12-30T08:10:40.521+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -7369,7 +7369,7 @@
         "startTime": "16:18:00",
         "lastUpdatedTime": "2026-12-30T08:18:34.201+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -7619,7 +7619,7 @@
         "startTime": "18:30:00",
         "lastUpdatedTime": "2026-12-30T08:20:44.028+0000",
         "endTime": "22:00:00",
-        "category": 3,
+        "category": 2,
         "type": 1,
         "startDate": "2026-12-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -7945,7 +7945,7 @@
         "startTime": "16:28:00",
         "lastUpdatedTime": "2026-12-30T08:28:09.432+0000",
         "endTime": "18:30:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -8735,7 +8735,7 @@
         "startTime": "17:00:00",
         "lastUpdatedTime": "2026-12-30T09:00:05.243+0000",
         "endTime": "21:00:00",
-        "category": 2,
+        "category": 1,
         "type": 1,
         "startDate": "2026-12-29T16:00:00.000+0000",
         "pressureDownArea": null,
@@ -8747,8 +8747,8 @@
         "actualEndTime": null,
         "waterOffArea": null,
         "startTime": "17:07:00",
-        "lastUpdatedTime": "2026-12-30T09:07:41.800+0000",
-        "endTime": "21:00:00",
+        "lastUpdatedTime": "2026-12-30T12:48:05.160+0000",
+        "endTime": "23:00:00",
         "category": 2,
         "type": 1,
         "startDate": "2026-12-29T16:00:00.000+0000",
@@ -205223,7 +205223,7 @@
         "startTime": "13:00:00",
         "lastUpdatedTime": "2026-12-30T08:31:32.536+0000",
         "endTime": "19:00:00",
-        "category": 2,
+        "category": 1,
         "type": 2,
         "startDate": "2026-12-29T16:00:00.000+0000",
         "pressureDownArea": {
@@ -233311,7 +233311,137 @@
         "startTime": "18:30:00",
         "lastUpdatedTime": "2026-12-30T10:13:55.092+0000",
         "endTime": "20:00:00",
+        "category": 1,
+        "type": 1,
+        "startDate": "2026-12-29T16:00:00.000+0000",
+        "pressureDownArea": null,
+        "isSchedule": false
+    },
+    {
+        "no": "202612300101",
+        "endDate": "2026-12-30T16:00:00.000+0000",
+        "actualEndTime": null,
+        "waterOffArea": {
+            "type": "MultiPolygon",
+            "coordinates": [
+                [
+                    [
+                        [
+                            120.62589704990391,
+                            22.430152582745357
+                        ],
+                        [
+                            120.62653541564943,
+                            22.42743029841462
+                        ],
+                        [
+                            120.62974333763125,
+                            22.428208807763124
+                        ],
+                        [
+                            120.62981307506563,
+                            22.429180698656626
+                        ],
+                        [
+                            120.62589704990391,
+                            22.430152582745357
+                        ]
+                    ]
+                ]
+            ]
+        },
+        "startTime": "08:00:00",
+        "lastUpdatedTime": "2026-12-30T10:32:30.446+0000",
+        "endTime": "17:00:00",
         "category": 3,
+        "type": 1,
+        "startDate": "2026-12-30T16:00:00.000+0000",
+        "pressureDownArea": null,
+        "isSchedule": false
+    },
+    {
+        "no": "202612300102",
+        "endDate": "2026-12-30T16:00:00.000+0000",
+        "actualEndTime": null,
+        "waterOffArea": {
+            "type": "MultiPolygon",
+            "coordinates": [
+                [
+                    [
+                        [
+                            120.62565565109252,
+                            22.361957926074894
+                        ],
+                        [
+                            120.62556982040404,
+                            22.359755221283116
+                        ],
+                        [
+                            120.63006520271301,
+                            22.357423491320073
+                        ],
+                        [
+                            120.63094496726988,
+                            22.359130123037268
+                        ],
+                        [
+                            120.62565565109252,
+                            22.361957926074894
+                        ]
+                    ]
+                ]
+            ]
+        },
+        "startTime": "08:00:00",
+        "lastUpdatedTime": "2026-12-30T10:38:10.870+0000",
+        "endTime": "17:00:00",
+        "category": 3,
+        "type": 1,
+        "startDate": "2026-12-30T16:00:00.000+0000",
+        "pressureDownArea": null,
+        "isSchedule": false
+    },
+    {
+        "no": "202612300103",
+        "endDate": "2026-12-29T16:00:00.000+0000",
+        "actualEndTime": null,
+        "waterOffArea": {
+            "type": "MultiPolygon",
+            "coordinates": [
+                [
+                    [
+                        [
+                            120.19681164521995,
+                            23.06774236646087
+                        ],
+                        [
+                            120.20073490109151,
+                            23.059288128794933
+                        ],
+                        [
+                            120.20158666058992,
+                            23.059050642539702
+                        ],
+                        [
+                            120.20086395556095,
+                            23.062684136402382
+                        ],
+                        [
+                            120.20282558349673,
+                            23.066127553114494
+                        ],
+                        [
+                            120.19681164521995,
+                            23.06774236646087
+                        ]
+                    ]
+                ]
+            ]
+        },
+        "startTime": "20:06:00",
+        "lastUpdatedTime": "2026-12-30T12:06:39.373+0000",
+        "endTime": "22:00:00",
+        "category": 2,
         "type": 1,
         "startDate": "2026-12-29T16:00:00.000+0000",
         "pressureDownArea": null,
