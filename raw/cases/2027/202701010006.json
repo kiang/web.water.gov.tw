@@ -1,12 +1,12 @@
 {
     "no": "202701010006",
     "endDate": "2026-12-31T16:00:00.000+0000",
-    "actualEndTime": null,
+    "actualEndTime": "2027-01-01T04:41:54.333+0000",
     "waterOffArea": null,
     "startTime": "09:30:00",
-    "lastUpdatedTime": "2027-01-01T01:27:37.332+0000",
+    "lastUpdatedTime": "2027-01-01T04:41:54.333+0000",
     "endTime": "17:00:00",
-    "category": 2,
+    "category": 1,
     "type": 1,
     "startDate": "2026-12-31T16:00:00.000+0000",
     "pressureDownArea": {
